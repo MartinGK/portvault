@@ -5153,7 +5153,7 @@
     }
   },
   "resident-evil-code-veronica-x": {
-    "key": "Resident Evil Code: Veronica X",
+    "key": "Resident Evil - Code: Veronica X",
     "wikipedia": {
       "title": "Resident Evil – Code: Veronica",
       "url": "https://en.wikipedia.org/wiki/Resident_Evil_%E2%80%93_Code:_Veronica"
@@ -5167,7 +5167,7 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:RECV_boxart.jpg"
     },
-    "checkedAt": "2026-12-07T18:10:57.716Z",
+    "checkedAt": "2026-12-21T14:00:22.303Z",
     "facts": {
       "year": 2000,
       "developers": [
@@ -6203,7 +6203,7 @@
     }
   },
   "star-trek-voyager-elite-force": {
-    "key": "Star Trek: Voyager – Elite Force",
+    "key": "Star Trek: Voyager - Elite Force",
     "wikipedia": {
       "title": "Star Trek: Voyager – Elite Force",
       "url": "https://en.wikipedia.org/wiki/Star_Trek:_Voyager_%E2%80%93_Elite_Force"
@@ -6217,7 +6217,7 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:Star_Trek_Voyager_Elite_Force.jpg"
     },
-    "checkedAt": "2026-10-15T15:46:38.866Z",
+    "checkedAt": "2026-12-21T14:01:00.620Z",
     "facts": {
       "year": 2000,
       "developers": [
@@ -10816,13 +10816,13 @@
     "checkedAt": "2026-10-26T06:28:09.818Z"
   },
   "the-binding-of-isaac-repentance": {
-    "key": "The Binding of Isaac: Repentance",
+    "key": "The Binding of Isaac: Repentance+",
     "wikipedia": {
       "title": "The Binding of Isaac: Rebirth",
       "url": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac:_Rebirth"
     },
     "qid": "Q16267631",
-    "summary": "The Binding of Isaac: Rebirth is a 2014 roguelike action-adventure game designed by Edmund McMillen and developed and published by Nicalis. Rebirth was released for Linux, Microsoft Windows, macOS, PlayStation 4 and PlayStation Vita in November 2014, for Xbox One, New Nintendo 3DS and Wii U in July 2015, for iOS in January 2017, for Nintendo Switch in March 2017, and for PlayStation 5 and Xbox Series X/S in November 2021, and Nintendo Switch 2 in November 2026.\nRebirth is a remake of The Binding of Isaac, which was developed by McMillen and Florian Himsl and released in 2011 as an Adobe Flash application.",
+    "summary": "The Binding of Isaac: Rebirth is a 2014 roguelike action-adventure game designed by Edmund McMillen and developed and published by Nicalis. Rebirth was released for Linux, Microsoft Windows, macOS, PlayStation 4 and PlayStation Vita in November 2014, for Xbox One, New Nintendo 3DS and Wii U in July 2015, for iOS in January 2017, for Nintendo Switch in March 2017, for PlayStation 5 and Xbox Series X/S in November 2021, and for Nintendo Switch 2 in November 2026.\nRebirth is a remake of The Binding of Isaac, which was developed by McMillen and Florian Himsl and released in 2011 as an Adobe Flash application.",
     "cover": {
       "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/The_Binding_of_Issac_Rebirth_cover.jpg",
       "width": 480,
@@ -10830,7 +10830,7 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:The_Binding_of_Issac_Rebirth_cover.jpg"
     },
-    "checkedAt": "2026-10-26T06:28:10.070Z",
+    "checkedAt": "2026-12-21T14:01:03.784Z",
     "facts": {
       "year": 2014,
       "developers": [
@@ -13819,7 +13819,20 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:The_Binding_of_Issac_Rebirth_cover.jpg"
     },
-    "checkedAt": "2026-11-09T07:04:59.950Z"
+    "checkedAt": "2026-11-09T07:04:59.950Z",
+    "facts": {
+      "year": 2014,
+      "developers": [
+        "Nicalis"
+      ],
+      "publishers": [
+        "Crayon"
+      ],
+      "genres": [
+        "action-adventure game",
+        "roguelite"
+      ]
+    }
   },
   "the-legend-of-zelda-tears-of-the-kingdom": {
     "key": "The Legend of Zelda: Tears of the Kingdom",
@@ -17365,7 +17378,7 @@
     "checkedAt": "2026-11-23T17:07:33.378Z"
   },
   "007-quantum-of-solace": {
-    "key": "007 Quantum of Solace",
+    "key": "007: Quantum of Solace",
     "wikipedia": {
       "title": "007: Quantum of Solace",
       "url": "https://en.wikipedia.org/wiki/007:_Quantum_of_Solace"
@@ -17379,7 +17392,7 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:Quantum_of_Solace_Cover_Art.PNG"
     },
-    "checkedAt": "2026-11-30T18:04:49.494Z",
+    "checkedAt": "2026-12-21T13:59:59.816Z",
     "facts": {
       "year": 2008,
       "developers": [
@@ -18119,7 +18132,7 @@
     }
   },
   "pokemon-xd-gale-of-darkness": {
-    "key": "Pokemon XD: Gale of Darkness",
+    "key": "Pokémon XD: Gale of Darkness",
     "wikipedia": {
       "title": "Pokémon XD: Gale of Darkness",
       "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_XD:_Gale_of_Darkness"
@@ -18133,7 +18146,7 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:Pok%C3%A9mon_XD-_Gale_of_Darkness_Coverart.png"
     },
-    "checkedAt": "2026-11-30T18:05:00.657Z",
+    "checkedAt": "2026-12-21T14:00:19.300Z",
     "facts": {
       "year": 2005,
       "developers": [
@@ -20847,5 +20860,3234 @@
     "key": "vril-engoine",
     "wikipedia": null,
     "checkedAt": "2026-12-07T18:11:16.246Z"
+  },
+  "a-link-between-worlds": {
+    "key": "A Link Between Worlds",
+    "wikipedia": {
+      "title": "The Legend of Zelda: A Link Between Worlds",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_Between_Worlds"
+    },
+    "qid": "Q11300470",
+    "summary": "The Legend of Zelda: A Link Between Worlds is a 2013 action-adventure game developed and published by Nintendo for the Nintendo 3DS. The game is the 17th in The Legend of Zelda series and is a spiritual sequel to the 1991 title The Legend of Zelda: A Link to the Past. Announced in April 2013, A Link Between Worlds was released in Australia, Europe, and North America in November, and in Japan a month later.\nThe story is set many years after the events of A Link to the Past.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/1b/The_Legend_of_Zelda_A_Link_Between_Worlds_NA_cover.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_A_Link_Between_Worlds_NA_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:00.082Z"
+  },
+  "afro-samurai": {
+    "key": "Afro Samurai",
+    "wikipedia": {
+      "title": "Afro Samurai (video game)",
+      "url": "https://en.wikipedia.org/wiki/Afro_Samurai_(video_game)"
+    },
+    "qid": "Q4690228",
+    "summary": "Afro Samurai is a 2009 action video game developed and published by Namco Bandai Games for the PlayStation 3 and Xbox 360. It is loosely based on the manga and anime series of the same name. It was released on January 27, 2009.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/91/Afro_Samurai_%28video_game%29_cover.jpg",
+      "width": 480,
+      "height": 589,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Afro_Samurai_(video_game)_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:00.354Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Bandai Namco Entertainment"
+      ],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "genres": [
+        "action game",
+        "post-apocalyptic"
+      ]
+    }
+  },
+  "atari800": {
+    "key": "Atari800",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:00.696Z"
+  },
+  "bayonetta-origins-cereza-and-the-lost-demon": {
+    "key": "Bayonetta Origins: Cereza and the Lost Demon",
+    "wikipedia": {
+      "title": "Bayonetta Origins: Cereza and the Lost Demon",
+      "url": "https://en.wikipedia.org/wiki/Bayonetta_Origins:_Cereza_and_the_Lost_Demon"
+    },
+    "qid": "Q115641643",
+    "summary": "Bayonetta Origins: Cereza and the Lost Demon is a 2023 action-adventure game developed by PlatinumGames and published by Nintendo for the Nintendo Switch. Serving as a prequel to Sega's Bayonetta series, it follows a young Cereza as she ventures into the forbidden Avalon Forest alongside the demon Cheshire. The game received generally positive reviews from critics, who praised its art direction, atmosphere, gameplay, and narrative, particularly the relationship between Cereza and Cheshire.",
+    "cover": null,
+    "checkedAt": "2026-12-21T14:00:00.938Z",
+    "facts": {
+      "year": 2023,
+      "developers": [],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "bioshock": {
+    "key": "BioShock",
+    "wikipedia": {
+      "title": "BioShock",
+      "url": "https://en.wikipedia.org/wiki/BioShock"
+    },
+    "qid": "Q57270",
+    "summary": "BioShock is a 2007 first-person shooter video game developed by 2K Boston (later Irrational Games) and 2K Australia, and published by 2K. The first game in the BioShock series, it was released for Microsoft Windows and Xbox 360 platforms in August 2007; a PlayStation 3 port by Irrational, 2K Marin, 2K Australia and Digital Extremes was released in October 2008. The game follows player character Jack, who discovers the underwater city of Rapture, built by business magnate Andrew Ryan to be an isolated utopia. The discovery of ADAM, a genetic material which grants superhuman powers, initiated the city's turbulent decline.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/BioShock_cover.jpg",
+      "width": 480,
+      "height": 595,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:BioShock_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:01.227Z",
+    "facts": {
+      "year": 2007,
+      "developers": [
+        "Irrational Games"
+      ],
+      "publishers": [
+        "2K"
+      ],
+      "genres": [
+        "first-person shooter",
+        "video game with LGBT character",
+        "science fiction"
+      ]
+    }
+  },
+  "bioshock-infinite": {
+    "key": "BioShock Infinite",
+    "wikipedia": {
+      "title": "BioShock Infinite",
+      "url": "https://en.wikipedia.org/wiki/BioShock_Infinite"
+    },
+    "qid": "Q2074746",
+    "summary": "BioShock Infinite is a first-person shooter video game developed by Irrational Games and published by 2K. The third installment of the BioShock series, Infinite was released worldwide for the PlayStation 3, Windows, Xbox 360, and OS X platforms in 2013. The game is set in the year 1912 and follows its protagonist, Booker DeWitt, who is sent to the airborne city Columbia to retrieve Elizabeth, a young woman held captive there. Booker and Elizabeth become involved in a class war between the nativist Founders that rule Columbia and the rebel Vox Populi, representing the city's underclass.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Official_cover_art_for_Bioshock_Infinite.jpg",
+      "width": 480,
+      "height": 680,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Official_cover_art_for_Bioshock_Infinite.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:01.510Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "Irrational Games",
+        "2K",
+        "Aspyr"
+      ],
+      "publishers": [
+        "2K"
+      ],
+      "genres": [
+        "first-person shooter"
+      ]
+    }
+  },
+  "blur": {
+    "key": "Blur",
+    "wikipedia": {
+      "title": "Blur (video game)",
+      "url": "https://en.wikipedia.org/wiki/Blur_(video_game)"
+    },
+    "qid": "Q886391",
+    "summary": "Blur (stylized as blur) is a 2010 arcade-style racing vehicular combat video game for Microsoft Windows, PlayStation 3 and Xbox 360. It was developed by Bizarre Creations and published by Activision. Blur features a racing style that incorporates real world cars and locales with arcade style handling and vehicular combat.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/c/c8/Blur_%28video_game%29.jpg",
+      "width": 480,
+      "height": 603,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Blur_(video_game).jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:01.780Z",
+    "facts": {
+      "year": 2010,
+      "developers": [
+        "Bizarre Creations"
+      ],
+      "publishers": [
+        "Activision Blizzard"
+      ],
+      "genres": [
+        "racing",
+        "vehicular combat game"
+      ]
+    }
+  },
+  "borderlands-2": {
+    "key": "Borderlands 2",
+    "wikipedia": {
+      "title": "Borderlands 2",
+      "url": "https://en.wikipedia.org/wiki/Borderlands_2"
+    },
+    "qid": "Q893422",
+    "summary": "Borderlands 2 is a 2012 action role-playing first-person shooter video game developed by Gearbox Software and published by 2K. Taking place five years following the events of Borderlands (2009), the game is again set on the planet of Pandora. The story follows a new group of Vault Hunters who must ally with the Crimson Raiders, a resistance group made up of civilian survivors and guerrilla fighters, to defeat the tyrannical Handsome Jack before he can unlock the power of a new Vault. The game features the ability to explore the in-game world and complete main missions and optional side quests, either in offline splitscreen, single-player or online cooperative gameplay.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/51/Borderlands_2_cover_art.png",
+      "width": 480,
+      "height": 644,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Borderlands_2_cover_art.png"
+    },
+    "checkedAt": "2026-12-21T14:00:02.037Z",
+    "facts": {
+      "year": 2012,
+      "developers": [
+        "Gearbox Software",
+        "Iron Galaxy Studios",
+        "Aspyr"
+      ],
+      "publishers": [
+        "2K"
+      ],
+      "genres": [
+        "first-person shooter",
+        "action role-playing game",
+        "LGBT-themed",
+        "video game with LGBT character"
+      ]
+    }
+  },
+  "breath-of-fire-iv": {
+    "key": "Breath of Fire IV",
+    "wikipedia": {
+      "title": "Breath of Fire IV",
+      "url": "https://en.wikipedia.org/wiki/Breath_of_Fire_IV"
+    },
+    "qid": "Q796510",
+    "summary": "Breath of Fire IV is a role-playing video game developed by Capcom, and is the fourth game in the Breath of Fire series. It was originally released for the PlayStation in Japan and North America in 2000, and Europe in 2001. The game was later released for Windows in Europe and Japan in 2003.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/17/BoFIVBox.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:BoFIVBox.png"
+    },
+    "checkedAt": "2026-12-21T14:00:02.293Z",
+    "facts": {
+      "year": 2000,
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "role-playing"
+      ]
+    }
+  },
+  "call-of-duty-4-modern-warfare": {
+    "key": "Call of Duty 4: Modern Warfare",
+    "wikipedia": {
+      "title": "Call of Duty 4: Modern Warfare",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Duty_4:_Modern_Warfare"
+    },
+    "qid": "Q76255",
+    "summary": "Call of Duty 4: Modern Warfare is a 2007 first-person shooter game developed by Infinity Ward and published by Activision. It is the fourth main installment in the Call of Duty series. The game breaks away from the World War II setting of previous entries and is instead set in modern times.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/5f/Call_of_Duty_4_Modern_Warfare.jpg",
+      "width": 480,
+      "height": 699,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Call_of_Duty_4_Modern_Warfare.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:02.528Z",
+    "facts": {
+      "year": 2007,
+      "developers": [
+        "Infinity Ward",
+        "Aspyr",
+        "Treyarch"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "genres": [
+        "first-person shooter"
+      ]
+    }
+  },
+  "call-of-duty-black-ops-iii": {
+    "key": "Call of Duty: Black Ops III",
+    "wikipedia": {
+      "title": "Call of Duty: Black Ops III",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Duty:_Black_Ops_III"
+    },
+    "qid": "Q19789342",
+    "summary": "Call of Duty: Black Ops III is a 2015 first-person shooter game developed by Treyarch and published by Activision. It is the twelfth entry in the Call of Duty series and the sequel to the 2012 video game Call of Duty: Black Ops II. It was released on PlayStation 4, Windows, and Xbox One on November 6, 2015. A feature-limited version developed by Beenox and Mercenary Technology that only supports multiplayer modes was released on PlayStation 3 and Xbox 360 and was also the final Call of Duty title released on those platforms.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b1/Black_Ops_3.jpg",
+      "width": 480,
+      "height": 639,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Black_Ops_3.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:02.778Z",
+    "facts": {
+      "year": 2015,
+      "developers": [
+        "Treyarch"
+      ],
+      "publishers": [],
+      "genres": [
+        "first-person shooter",
+        "cyberpunk",
+        "science fiction"
+      ]
+    }
+  },
+  "call-of-duty-world-at-war": {
+    "key": "Call of Duty: World at War",
+    "wikipedia": {
+      "title": "Call of Duty: World at War",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Duty:_World_at_War"
+    },
+    "qid": "Q207797",
+    "summary": "Call of Duty: World at War is a 2008 first-person shooter game developed by Treyarch and published by Activision. It is the fifth main installment of the Call of Duty series and is the fourth entry in the series to be set during World War II. The game was announced by Activision in June 2008 and was released in November 2008 for the PlayStation 3, Windows, Xbox 360, and Wii. Other games under the World at War title were published for the Nintendo DS and the PlayStation 2, featuring different storylines and missions.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/69/WAW_Cover_Art.jpg",
+      "width": 480,
+      "height": 660,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:WAW_Cover_Art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:03.041Z",
+    "facts": {
+      "year": 2008,
+      "developers": [
+        "Treyarch",
+        "Exakt Entertainment",
+        "Arkane Studios"
+      ],
+      "publishers": [
+        "Activision Blizzard"
+      ],
+      "genres": [
+        "first-person shooter"
+      ]
+    }
+  },
+  "castlevania-dawn-of-sorrow": {
+    "key": "Castlevania: Dawn of Sorrow",
+    "wikipedia": {
+      "title": "Castlevania: Dawn of Sorrow",
+      "url": "https://en.wikipedia.org/wiki/Castlevania:_Dawn_of_Sorrow"
+    },
+    "qid": "Q2287853",
+    "summary": "Castlevania: Dawn of Sorrow is a 2005 action role-playing game developed and published by Konami. It is part of Konami's Castlevania video game series and the first Castlevania game released on the Nintendo DS. The game is the sequel to Castlevania: Aria of Sorrow and incorporates many elements from its predecessor. \nDawn of Sorrow continues the story of Aria of Sorrow: Dracula has been defeated, with his powers assumed by his reincarnation, Soma Cruz.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/Castlevania_Dawn_of_Sorrow_NA_Cover.jpg",
+      "width": 480,
+      "height": 435,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Castlevania_Dawn_of_Sorrow_NA_Cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:03.305Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Konami"
+      ],
+      "publishers": [
+        "Konami"
+      ],
+      "genres": [
+        "Metroidvania"
+      ]
+    }
+  },
+  "castlevania-rondo-of-blood": {
+    "key": "Castlevania: Rondo of Blood",
+    "wikipedia": {
+      "title": "Castlevania: Rondo of Blood",
+      "url": "https://en.wikipedia.org/wiki/Castlevania:_Rondo_of_Blood"
+    },
+    "qid": "Q2421908",
+    "summary": "Castlevania: Rondo of Blood, originally released in Japan as Akumajō Dracula X: Chi no Rondo, is a 1993 platform game developed by Konami and released for the PC Engine Super CD-ROM² system directed by Toru Hagihara. Part of the Castlevania series, protagonist Richter Belmont goes to save his lover Annette, who was abducted by Dracula. It was first released exclusively in Japan on October 29, 1993.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Dracula_x_%28j%29_front.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Dracula_x_(j)_front.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:03.544Z",
+    "facts": {
+      "year": 1993,
+      "developers": [
+        "Konami"
+      ],
+      "publishers": [
+        "Konami"
+      ],
+      "genres": [
+        "platform game",
+        "survival horror",
+        "action-adventure game"
+      ]
+    }
+  },
+  "command-and-conquer-red-alert-3": {
+    "key": "Command & Conquer: Red Alert 3",
+    "wikipedia": {
+      "title": "Command & Conquer: Red Alert 3",
+      "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert_3"
+    },
+    "qid": "Q746351",
+    "summary": "Command & Conquer: Red Alert 3 is a real-time strategy video game developed by EA Los Angeles and published by Electronic Arts. It was released in October 2008 in the United States and Europe for Microsoft Windows. An Xbox 360 version was released on November 11.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9b/Command_%26_Conquer_Red_Alert_3_Game_Cover.jpg",
+      "width": 480,
+      "height": 619,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Command_%26_Conquer_Red_Alert_3_Game_Cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:03.802Z",
+    "facts": {
+      "year": 2008,
+      "developers": [
+        "Danger Close Games"
+      ],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "genres": [
+        "real-time strategy"
+      ]
+    }
+  },
+  "dark-souls-remastered": {
+    "key": "Dark Souls Remastered",
+    "wikipedia": {
+      "title": "Dark Souls (video game)",
+      "url": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)"
+    },
+    "qid": "Q1166232",
+    "summary": "Dark Souls is a 2011 action role-playing game developed by FromSoftware and published by Namco Bandai Games. It is the first game in the Dark Souls series and a spiritual successor to FromSoftware's Demon's Souls. Set in the kingdom of Lordran, the game follows the Chosen Undead, who escapes from the Northern Undead Asylum and travels through Lordran to discover the fate of the undead.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg",
+      "width": 480,
+      "height": 619,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Dark_Souls_Cover_Art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:04.076Z",
+    "facts": {
+      "year": 2011,
+      "developers": [
+        "FromSoftware"
+      ],
+      "publishers": [
+        "Namco Bandai Games America Inc.",
+        "FromSoftware"
+      ],
+      "genres": [
+        "action role-playing game",
+        "adventure",
+        "soulslike",
+        "dark fantasy"
+      ]
+    }
+  },
+  "deadpool": {
+    "key": "Deadpool",
+    "wikipedia": {
+      "title": "Deadpool (video game)",
+      "url": "https://en.wikipedia.org/wiki/Deadpool_(video_game)"
+    },
+    "qid": "Q2112423",
+    "summary": "Deadpool is an action-adventure video game based on the Marvel Comics antihero of the same name. It was developed by High Moon Studios and published by Activision for PlayStation 3, Windows, and Xbox 360 in June 2013. Written by Daniel Way, the game's story follows Deadpool as he joins forces with Cable and the X-Men in order to thwart Mister Sinister's latest scheme, getting into numerous comedic adventures along the way.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Deadpool_video_game_cover.png",
+      "width": 480,
+      "height": 559,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Deadpool_video_game_cover.png"
+    },
+    "checkedAt": "2026-12-21T14:00:04.349Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "High Moon Studios"
+      ],
+      "publishers": [],
+      "genres": [
+        "action game",
+        "hack and slash",
+        "third-person shooter"
+      ]
+    }
+  },
+  "doom-eternal": {
+    "key": "DOOM Eternal",
+    "wikipedia": {
+      "title": "Doom Eternal",
+      "url": "https://en.wikipedia.org/wiki/Doom_Eternal"
+    },
+    "qid": "Q55662649",
+    "summary": "Doom Eternal is a 2020 first-person shooter game developed by id Software and published by Bethesda Softworks. It is the sequel to Doom (2016), and the seventh game in the Doom series. The story follows the Doom Slayer once again, on a mission to end Hell's consumption of Earth and foil the alien Maykrs' plans to exterminate humanity.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9d/Cover_Art_of_Doom_Eternal.png",
+      "width": 480,
+      "height": 642,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Cover_Art_of_Doom_Eternal.png"
+    },
+    "checkedAt": "2026-12-21T14:00:04.597Z",
+    "facts": {
+      "year": 2020,
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "genres": [
+        "first-person shooter",
+        "science fiction",
+        "horror",
+        "twitch shooter"
+      ]
+    }
+  },
+  "downhill-domination": {
+    "key": "Downhill Domination",
+    "wikipedia": {
+      "title": "Downhill Domination",
+      "url": "https://en.wikipedia.org/wiki/Downhill_Domination"
+    },
+    "qid": "Q3280112",
+    "summary": "Downhill Domination is a racing video game developed by Incog Inc. Entertainment and published by Sony Computer Entertainment for the PlayStation 2. It was released in North America in 2003 and in Europe by Codemasters in 2004.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/25/Downhill_Domination_Coverart.png",
+      "width": 480,
+      "height": 681,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Downhill_Domination_Coverart.png"
+    },
+    "checkedAt": "2026-12-21T14:00:04.867Z",
+    "facts": {
+      "year": 2003,
+      "developers": [
+        "Incognito Entertainment"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "faceship": {
+    "key": "FaceShip",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:05.275Z"
+  },
+  "fifa-10": {
+    "key": "FIFA 10",
+    "wikipedia": {
+      "title": "FIFA 10",
+      "url": "https://en.wikipedia.org/wiki/FIFA_10"
+    },
+    "qid": "Q583301",
+    "summary": "FIFA 10 (titled FIFA Soccer 10 in North America) is a football simulation video game developed by EA Canada and published by Electronic Arts worldwide under the EA Sports label. It was released on 2 October 2009 in Europe, 1 October in Australasia and 20 October 2009 in North America. It is available for the PlayStation 3, Xbox 360, Microsoft Windows, PlayStation 2 and Wii.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/24/FIFA_10_Cover.jpg",
+      "width": 480,
+      "height": 601,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:FIFA_10_Cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:05.532Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "EA Vancouver"
+      ],
+      "publishers": [
+        "EA Sports"
+      ],
+      "genres": [
+        "association football"
+      ]
+    }
+  },
+  "final-fantasy-xiii": {
+    "key": "Final Fantasy XIII",
+    "wikipedia": {
+      "title": "Final Fantasy XIII",
+      "url": "https://en.wikipedia.org/wiki/Final_Fantasy_XIII"
+    },
+    "qid": "Q390595",
+    "summary": "Final Fantasy XIII is a 2009 role-playing video game developed and published by Square Enix for the PlayStation 3 and Xbox 360 consoles and later for Windows (in 2014). Released in Japan in December 2009 and internationally in March 2010, it is the thirteenth title in the mainline Final Fantasy series. The game includes fast-paced combat, a new system for the series for determining which abilities are developed for the characters called \"Crystarium\", and a customizable \"Paradigm\" system to control which abilities are used by the characters.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Final_Fantasy_XIII_EU_box_art.jpg",
+      "width": 480,
+      "height": 595,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Final_Fantasy_XIII_EU_box_art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:05.780Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Square Enix"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "genres": [
+        "role-playing",
+        "science fiction"
+      ]
+    }
+  },
+  "fire-emblem-warriors": {
+    "key": "Fire Emblem Warriors",
+    "wikipedia": {
+      "title": "Fire Emblem Warriors",
+      "url": "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors"
+    },
+    "qid": "Q30589355",
+    "summary": "Fire Emblem Warriors is a 2017 hack and slash action role-playing game co-developed by Omega Force and Team Ninja, and published by Koei Tecmo in Japan and Nintendo internationally for the Nintendo Switch and New Nintendo 3DS. The game is a crossover between Koei Tecmo's Dynasty Warriors franchise, and the Fire Emblem series developed by Intelligent Systems. The story follows the quest of Aytolis's twin royal heirs to defend their realm when the king of neighbouring Gristonne starts summoning an evil dragon, with the gameplay combining the arena-based action combat in Dynasty Warriors with relationship and weapon systems from Fire Emblem. The game was supported with downloadable content adding additional playable characters during 2017 and 2018.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/Fire_Emblem_Warriors.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Fire_Emblem_Warriors.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:06.055Z",
+    "facts": {
+      "year": 2017,
+      "developers": [
+        "Omega Force",
+        "Team Ninja",
+        "Intelligent Systems"
+      ],
+      "publishers": [
+        "Nintendo",
+        "Koei Tecmo Games"
+      ],
+      "genres": [
+        "hack and slash",
+        "action game"
+      ]
+    }
+  },
+  "fnql": {
+    "key": "FnQL",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:06.407Z"
+  },
+  "forza-motorsport": {
+    "key": "Forza Motorsport",
+    "wikipedia": {
+      "title": "Forza Motorsport (2005 video game)",
+      "url": "https://en.wikipedia.org/wiki/Forza_Motorsport_(2005_video_game)"
+    },
+    "qid": "Q1439326",
+    "summary": "Forza Motorsport is a 2005 simulation racing video game developed by Turn 10 Studios and published by Microsoft Game Studios for the Xbox gaming system. The word Forza is Italian for strength. The game is the first installment in the Forza series, which has continued on Microsoft's subsequent consoles, the Xbox 360, Xbox One, and Xbox Series X/S. It features over 200 cars and multiple real world and fictional race courses.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Forza_Motorsport_Coverart.png",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Forza_Motorsport_Coverart.png"
+    },
+    "checkedAt": "2026-12-21T14:00:07.035Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Turn 10 Studios"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "genres": [
+        "sim racing"
+      ]
+    }
+  },
+  "gears-of-war": {
+    "key": "Gears of War",
+    "wikipedia": {
+      "title": "Gears of War (video game)",
+      "url": "https://en.wikipedia.org/wiki/Gears_of_War_(video_game)"
+    },
+    "qid": "Q636219",
+    "summary": "Gears of War is a 2006 third-person shooter video game developed by Epic Games and published by Microsoft Game Studios. It is the first installment of the Gears of War series, and was initially released as an exclusive title for the Xbox 360 in November 2006. A Microsoft Windows version, developed in conjunction with People Can Fly, was released in November 2007.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/82/Gears_of_war_cover_art.jpg",
+      "width": 480,
+      "height": 658,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Gears_of_war_cover_art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:07.298Z",
+    "facts": {
+      "year": 2006,
+      "developers": [],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "genres": [
+        "third-person shooter",
+        "post-apocalyptic"
+      ]
+    }
+  },
+  "god-of-war-collection": {
+    "key": "God of War Collection",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:07.788Z"
+  },
+  "gopher64": {
+    "key": "Gopher64",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:08.094Z"
+  },
+  "gran-turismo-5-prologue": {
+    "key": "Gran Turismo 5 Prologue",
+    "wikipedia": {
+      "title": "Gran Turismo 5 Prologue",
+      "url": "https://en.wikipedia.org/wiki/Gran_Turismo_5_Prologue"
+    },
+    "qid": "Q2324928",
+    "summary": "Gran Turismo 5 Prologue is a 2007 sim racing video game developed by Polyphony Digital and published by Sony Computer Entertainment for the PlayStation 3. It is the eighth overall installment in the Gran Turismo series. Gran Turismo 5 Prologue is a precursor to Gran Turismo 5, in celebration of the series' tenth anniversary.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/86/Gran_Turismo_5_Prologue.jpg",
+      "width": 480,
+      "height": 545,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Gran_Turismo_5_Prologue.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:08.397Z",
+    "facts": {
+      "year": 2007,
+      "developers": [
+        "Polyphony Digital"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "gran-turismo-6": {
+    "key": "Gran Turismo 6",
+    "wikipedia": {
+      "title": "Gran Turismo 6",
+      "url": "https://en.wikipedia.org/wiki/Gran_Turismo_6"
+    },
+    "qid": "Q5884557",
+    "summary": "Gran Turismo 6 is a 2013 racing simulation video game developed by Polyphony Digital and published by Sony Computer Entertainment for the PlayStation 3. It is the sixth main installment and the eleventh overall in the Gran Turismo series. The game was released worldwide on December 6, 2013.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/GranTurismo6.jpg",
+      "width": 480,
+      "height": 553,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:GranTurismo6.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:08.635Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "Polyphony Digital"
+      ],
+      "publishers": [
+        "Japan Studio"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "grand-theft-auto-2": {
+    "key": "Grand Theft Auto 2",
+    "wikipedia": {
+      "title": "Grand Theft Auto 2",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_2"
+    },
+    "qid": "Q94460",
+    "summary": "Grand Theft Auto 2 is a 1999 action-adventure game developed by DMA Design and published by Rockstar Games. It is the sequel to 1997's Grand Theft Auto, and the second main entry in the Grand Theft Auto series. Set within a retrofuturistic metropolis known as Anywhere City, the game focuses on players taking the role of a criminal as they roam an open world, conducting jobs for various crime syndicates and having free rein to do whatever they wish to achieve their goal.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/GTA2_Box_art.jpg",
+      "width": 480,
+      "height": 562,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:GTA2_Box_art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:08.883Z",
+    "facts": {
+      "year": 1999,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "action-adventure game",
+        "cyberpunk"
+      ]
+    }
+  },
+  "grand-theft-auto-liberty-city-stories": {
+    "key": "Grand Theft Auto: Liberty City Stories",
+    "wikipedia": {
+      "title": "Grand Theft Auto: Liberty City Stories",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories"
+    },
+    "qid": "Q94778",
+    "summary": "Grand Theft Auto: Liberty City Stories is a 2005 action-adventure game developed in a collaboration between Rockstar Leeds and Rockstar North, and published by Rockstar Games. The ninth installment in the Grand Theft Auto series, it was initially released as a PlayStation Portable exclusive in October 2005. A port for the PlayStation 2 was later released in June 2006.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Grand_Theft_Auto_Liberty_City_Stories_box.jpg",
+      "width": 480,
+      "height": 624,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Grand_Theft_Auto_Liberty_City_Stories_box.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:09.132Z",
+    "facts": {
+      "year": 2005,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "action-adventure game",
+        "video game with LGBT character"
+      ]
+    }
+  },
+  "gunvalkyrie": {
+    "key": "GunValkyrie",
+    "wikipedia": {
+      "title": "Gunvalkyrie",
+      "url": "https://en.wikipedia.org/wiki/Gunvalkyrie"
+    },
+    "qid": "Q23992",
+    "summary": "Gunvalkyrie (ガンヴァルキリー, Ganvarukirī) is a third-person shooter video game developed by Smilebit and published by Sega for the Microsoft Xbox. It was released on March 19, 2002 in North America; March 21, 2002 in Japan; and May 17, 2002 in PAL regions. Set in an alternate history science fiction world where the British Empire rules Earth and various extrasolar planets, the game tasks the player with exterminating the giant insects that infest the colonies of the planet Tir na Nog.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/22/Gunvalkyriecover.jpg",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Gunvalkyriecover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:09.409Z",
+    "facts": {
+      "year": 2002,
+      "developers": [
+        "Sega Sports R&D"
+      ],
+      "publishers": [],
+      "genres": [
+        "third-person shooter",
+        "science fiction"
+      ]
+    }
+  },
+  "heroes-of-might-and-magic-iv": {
+    "key": "Heroes of Might and Magic IV",
+    "wikipedia": {
+      "title": "Heroes of Might and Magic IV",
+      "url": "https://en.wikipedia.org/wiki/Heroes_of_Might_and_Magic_IV"
+    },
+    "qid": "Q641684",
+    "summary": "Heroes of Might and Magic IV is a turn-based strategy game developed by Gus Smedstad through New World Computing and published by the 3DO Company for Microsoft Windows-based personal computers in 2002. A Macintosh port was subsequently developed by Contraband Entertainment and released by the 3DO Company. The fourth installment of the popular Heroes of Might and Magic franchise, it is the sequel to Heroes of Might and Magic III, and was the last to be developed by New World Computing.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/c/cc/Heroes_of_Might_and_Magic_IV_box.jpg",
+      "width": 480,
+      "height": 681,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Heroes_of_Might_and_Magic_IV_box.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:09.660Z",
+    "facts": {
+      "year": 2002,
+      "developers": [
+        "New World Computing"
+      ],
+      "publishers": [
+        "The 3DO Company"
+      ],
+      "genres": [
+        "turn-based strategy"
+      ]
+    }
+  },
+  "hyrule-warriors-age-of-calamity": {
+    "key": "Hyrule Warriors: Age of Calamity",
+    "wikipedia": {
+      "title": "Hyrule Warriors: Age of Calamity",
+      "url": "https://en.wikipedia.org/wiki/Hyrule_Warriors:_Age_of_Calamity"
+    },
+    "qid": "Q98969837",
+    "summary": "Hyrule Warriors: Age of Calamity is a 2020 hack and slash game developed by Koei Tecmo's Omega Force and published by Nintendo for the Nintendo Switch. Like the original Hyrule Warriors (2014), Age of Calamity is a crossover that mixes the world and characters of Nintendo's The Legend of Zelda series with the gameplay of Koei Tecmo's Dynasty Warriors series, acting as a spin-off of The Legend of Zelda: Breath of the Wild (2017).\nSet 100 years before Breath of the Wild, Age of Calamity takes place in an era glanced via flashbacks in the original game, and follows Link and Princess Zelda as they gather allies across Hyrule to fend off forces led by the evil Calamity Ganon, who is attempting to revive himself and destroy the kingdom.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Hyrule_Warriors_Age_Of_Calamity.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Hyrule_Warriors_Age_Of_Calamity.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:09.941Z",
+    "facts": {
+      "year": 2020,
+      "developers": [
+        "Omega Force"
+      ],
+      "publishers": [
+        "Koei Tecmo Holdings"
+      ],
+      "genres": [
+        "hack and slash",
+        "crowd-combat"
+      ]
+    }
+  },
+  "hyrule-warriors-age-of-imprisonment": {
+    "key": "Hyrule Warriors: Age of Imprisonment",
+    "wikipedia": {
+      "title": "Hyrule Warriors: Age of Imprisonment",
+      "url": "https://en.wikipedia.org/wiki/Hyrule_Warriors:_Age_of_Imprisonment"
+    },
+    "qid": "Q133804382",
+    "summary": "Hyrule Warriors: Age of Imprisonment is a 2025 hack and slash game developed by Koei Tecmo's AAA Games Studio and published by Nintendo for the Nintendo Switch 2. Like its predecessors, Age of Imprisonment is a crossover that mixes the world and characters of Nintendo's The Legend of Zelda series with the gameplay of Koei Tecmo's Dynasty Warriors series. The story takes place during the Imprisoning War depicted in The Legend of Zelda: Tears of the Kingdom (2023).",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/82/HyruleWarriors-AgeOfImprisonment-KeyArt.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:HyruleWarriors-AgeOfImprisonment-KeyArt.png"
+    },
+    "checkedAt": "2026-12-21T14:00:10.217Z",
+    "facts": {
+      "year": 2025,
+      "developers": [
+        "Koei Tecmo Games"
+      ],
+      "publishers": [
+        "Nintendo",
+        "Koei Tecmo Games"
+      ],
+      "genres": [
+        "crowd-combat",
+        "hack and slash"
+      ]
+    }
+  },
+  "james-pond-2-codename-robocod": {
+    "key": "James Pond 2: Codename RoboCod",
+    "wikipedia": {
+      "title": "James Pond 2",
+      "url": "https://en.wikipedia.org/wiki/James_Pond_2"
+    },
+    "qid": "Q44346",
+    "summary": "James Pond 2: Codename: RoboCod, also known as Super James Pond on Super NES and Game Boy in North America and Super James Pond 2 in Europe, is a 1991 platform video game. It is the second installment in the James Pond series after James Pond: Underwater Agent and was developed by the same British teams as the original. The title music by Richard Joseph is a marimba-heavy rendition of the RoboCop film theme.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/James_pond_2_cover.jpg",
+      "width": 480,
+      "height": 600,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:James_pond_2_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:10.457Z",
+    "facts": {
+      "year": 1991,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "platform game",
+        "Christmas"
+      ]
+    }
+  },
+  "kenshi": {
+    "key": "Kenshi",
+    "wikipedia": {
+      "title": "Kenshi (video game)",
+      "url": "https://en.wikipedia.org/wiki/Kenshi_(video_game)"
+    },
+    "qid": "Q60770258",
+    "summary": "Kenshi is a real-time strategy and action role-playing game developed and published by Lo-Fi Games for Windows. The game focuses on sandbox gameplay features that give the player freedom to do what they want in its world instead of focusing on a linear story. Kenshi's development was primarily led by a single person over the course of twelve years, and it was released on December 6, 2018.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Kenshi_logo.png",
+      "width": 480,
+      "height": 310,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Kenshi_logo.png"
+    },
+    "checkedAt": "2026-12-21T14:00:10.728Z",
+    "facts": {
+      "year": 2018,
+      "developers": [
+        "Lo-Fi Games"
+      ],
+      "publishers": [
+        "Lo-Fi Games"
+      ],
+      "genres": [
+        "role-playing",
+        "science fiction",
+        "post-apocalyptic"
+      ]
+    }
+  },
+  "killzone-2": {
+    "key": "Killzone 2",
+    "wikipedia": {
+      "title": "Killzone 2",
+      "url": "https://en.wikipedia.org/wiki/Killzone_2"
+    },
+    "qid": "Q608954",
+    "summary": "Killzone 2 is a 2009 first-person shooter video game developed by Guerrilla Games and published by Sony Computer Entertainment for the PlayStation 3. It is the second main installment in the Killzone series, following 2004's Killzone.\nSimilar to its predecessor, Killzone 2 takes place in the 24th century and chronicles the war between two human factions; the Vektans, and the Helghast.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/31/Killzone2_Box_Art.jpg",
+      "width": 480,
+      "height": 552,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Killzone2_Box_Art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:10.979Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Guerrilla Games",
+        "Sony Interactive Entertainment"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "first-person shooter",
+        "science fiction",
+        "action game"
+      ]
+    }
+  },
+  "killzone-3": {
+    "key": "Killzone 3",
+    "wikipedia": {
+      "title": "Killzone 3",
+      "url": "https://en.wikipedia.org/wiki/Killzone_3"
+    },
+    "qid": "Q528128",
+    "summary": "Killzone 3 is a 2011 first-person shooter video game for the PlayStation 3, developed by Guerrilla Games and published by Sony Computer Entertainment. It is the fourth installment in the Killzone series, the first game in the series to be presented in stereoscopic 3D, and the first to include motion controls using the PlayStation Move. It is a direct sequel to Killzone 2.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/91/Killzone_3.jpg",
+      "width": 480,
+      "height": 553,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Killzone_3.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:11.244Z",
+    "facts": {
+      "year": 2011,
+      "developers": [
+        "Guerrilla Games",
+        "Sony Interactive Entertainment"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "first-person shooter",
+        "action game"
+      ]
+    }
+  },
+  "killzone-hd": {
+    "key": "Killzone HD",
+    "wikipedia": {
+      "title": "Killzone (video game)",
+      "url": "https://en.wikipedia.org/wiki/Killzone_(video_game)"
+    },
+    "qid": "Q1129775",
+    "summary": "Killzone is a 2004 first-person shooter video game developed by Guerrilla Games and published by Sony Computer Entertainment for the PlayStation 2. It is the first installment of the Killzone series and the first partnership between Guerrilla and Sony. A remaster developed by Supermassive Games was re-released within the Killzone Trilogy for PlayStation 3 as well as a standalone PSN title in 2012.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/94/Killzonecoverart.jpg",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Killzonecoverart.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:11.501Z"
+  },
+  "lazuli": {
+    "key": "Lazuli",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:11.845Z"
+  },
+  "lego-batman-the-videogame": {
+    "key": "LEGO Batman: The Videogame",
+    "wikipedia": {
+      "title": "Lego Batman: The Videogame",
+      "url": "https://en.wikipedia.org/wiki/Lego_Batman:_The_Videogame"
+    },
+    "qid": "Q74545",
+    "summary": "Lego Batman: The Videogame is a 2008 action-adventure game developed by Traveller's Tales and published by Warner Bros. Interactive Entertainment for the Xbox 360, PlayStation 2, PlayStation 3, PlayStation Portable, Wii, Nintendo DS, and Microsoft Windows. A port for Mac OS X was released in April 2009 by Feral Interactive.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Lego_batman_cover.jpg",
+      "width": 480,
+      "height": 603,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Lego_batman_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:12.090Z",
+    "facts": {
+      "year": 2008,
+      "developers": [
+        "Traveller's Tales"
+      ],
+      "publishers": [
+        "Warner Bros. Games"
+      ],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "martypc": {
+    "key": "MartyPC",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:12.467Z"
+  },
+  "me3tweaks-mod-manager": {
+    "key": "ME3Tweaks Mod Manager",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:12.786Z"
+  },
+  "metal-gear-solid-the-twin-snakes": {
+    "key": "Metal Gear Solid: The Twin Snakes",
+    "wikipedia": {
+      "title": "Metal Gear Solid: The Twin Snakes",
+      "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid:_The_Twin_Snakes"
+    },
+    "qid": "Q2480047",
+    "summary": "Metal Gear Solid: The Twin Snakes is a 2004 action-adventure stealth game developed by Konami and Silicon Knights and published by Konami for the GameCube. It is a remake of 1998's Metal Gear Solid.\nThe Twin Snakes features graphical improvements over the original, new cutscenes written and directed by Ryuhei Kitamura, and gameplay functions originally introduced in the sequel Metal Gear Solid 2: Sons of Liberty.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/Ttsbox.jpg",
+      "width": 480,
+      "height": 671,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ttsbox.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:13.041Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "Silicon Knights"
+      ],
+      "publishers": [
+        "Konami"
+      ],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "metroid-other-m": {
+    "key": "Metroid: Other M",
+    "wikipedia": {
+      "title": "Metroid: Other M",
+      "url": "https://en.wikipedia.org/wiki/Metroid:_Other_M"
+    },
+    "qid": "Q2005910",
+    "summary": "Metroid: Other M is a 2010 action-adventure game developed by Tecmo Koei's Team Ninja and Nintendo and published by Nintendo for the Wii. It is the eighth main Metroid game, taking place between Super Metroid (1994) and Metroid Fusion (2002). The player controls the intergalactic bounty hunter Samus Aran, who investigates a derelict space station with a Galactic Federation platoon, including her former commanding officer, Adam Malkovich.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6f/Metroid_Other_M_Cover.jpg",
+      "width": 480,
+      "height": 662,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Metroid_Other_M_Cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:13.317Z",
+    "facts": {
+      "year": 2010,
+      "developers": [
+        "Team Ninja",
+        "D-Rockets",
+        "Nintendo Software Planning & Development"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action-adventure game",
+        "science fiction"
+      ]
+    }
+  },
+  "mgsm2fix": {
+    "key": "MGSM2Fix",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:13.598Z"
+  },
+  "minecraft-legacy-console-edition": {
+    "key": "Minecraft: Legacy Console Edition",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:14.095Z"
+  },
+  "mirrors-edge": {
+    "key": "Mirror's Edge",
+    "wikipedia": {
+      "title": "Mirror's Edge",
+      "url": "https://en.wikipedia.org/wiki/Mirror%27s_Edge"
+    },
+    "qid": "Q526350",
+    "summary": "Mirror's Edge is a 2008 first-person action-adventure platform game developed by DICE and published by Electronic Arts. The game was released for PlayStation 3 and Xbox 360 in November 2008, and for Windows in January 2009. Set in a near-future city, it follows the story of Faith Connors, an underground parkour courier who transmits messages while evading government surveillance.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/97/Mirror%27s_Edge.jpg",
+      "width": 480,
+      "height": 673,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Mirror%27s_Edge.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:14.367Z",
+    "facts": {
+      "year": 2008,
+      "developers": [
+        "DICE"
+      ],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "genres": [
+        "action-adventure game",
+        "platform game"
+      ]
+    }
+  },
+  "monster-hunter-rise": {
+    "key": "Monster Hunter Rise",
+    "wikipedia": {
+      "title": "Monster Hunter Rise",
+      "url": "https://en.wikipedia.org/wiki/Monster_Hunter_Rise"
+    },
+    "qid": "Q99441852",
+    "summary": "Monster Hunter Rise is a 2021 action role-playing game in the Monster Hunter series, developed and published by Capcom for the Nintendo Switch. It was released worldwide in March 2021, with a Windows port released in January 2022 and ports for PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S were released in January 2023. Mobile versions were soft-launched in October 2026.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Monster_hunter_rise_cover.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Monster_hunter_rise_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:14.638Z",
+    "facts": {
+      "year": 2021,
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "action role-playing game"
+      ]
+    }
+  },
+  "motorstorm-apocalypse": {
+    "key": "MotorStorm Apocalypse",
+    "wikipedia": {
+      "title": "MotorStorm: Apocalypse",
+      "url": "https://en.wikipedia.org/wiki/MotorStorm:_Apocalypse"
+    },
+    "qid": "Q765985",
+    "summary": "MotorStorm: Apocalypse is a 2011 racing video game developed by Evolution Studios and published by Sony Computer Entertainment for the PlayStation 3. It is the fourth game in the MotorStorm series and the third for the PlayStation 3. The title was revealed shortly before the beginning of the Electronic Entertainment Expo 2010 on the PlayStation Blog by Evolution Studios on 6 June.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/MotorStorm_Apocalypse.png",
+      "width": 480,
+      "height": 552,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:MotorStorm_Apocalypse.png"
+    },
+    "checkedAt": "2026-12-21T14:00:14.891Z",
+    "facts": {
+      "year": 2011,
+      "developers": [
+        "Evolution Studios"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "racing",
+        "post-apocalyptic"
+      ]
+    }
+  },
+  "motorstorm-arctic-edge": {
+    "key": "MotorStorm: Arctic Edge",
+    "wikipedia": {
+      "title": "MotorStorm: Arctic Edge",
+      "url": "https://en.wikipedia.org/wiki/MotorStorm:_Arctic_Edge"
+    },
+    "qid": "Q24071",
+    "summary": "MotorStorm: Arctic Edge is a 2009 racing video game developed by Bigbig Studios and published by Sony Computer Entertainment for the PlayStation Portable. A port developed by Virtuos for the PlayStation 2 was released the same year. It is the third game in the MotorStorm series and the only one to not be released on the PlayStation 3.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/MotorStorm_Arctic_Edge.jpg",
+      "width": 480,
+      "height": 634,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:MotorStorm_Arctic_Edge.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:15.176Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Bigbig Studios"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "motorstorm-pacific-rift": {
+    "key": "MotorStorm: Pacific Rift",
+    "wikipedia": {
+      "title": "MotorStorm: Pacific Rift",
+      "url": "https://en.wikipedia.org/wiki/MotorStorm:_Pacific_Rift"
+    },
+    "qid": "Q766891",
+    "summary": "MotorStorm: Pacific Rift is a 2008 racing video game developed by Evolution Studios and published by Sony Computer Entertainment for the PlayStation 3. It is the second installment in the MotorStorm series and the sequel to MotorStorm. The game was announced by Sony following their acquisition of Evolution Studios and was released on 28 October 2008 in North America.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/12/MotorStorm_Pacific_Rift.jpg",
+      "width": 480,
+      "height": 551,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:MotorStorm_Pacific_Rift.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:15.424Z",
+    "facts": {
+      "year": 2008,
+      "developers": [
+        "Evolution Studios"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "new-super-mario-bros-2": {
+    "key": "New Super Mario Bros. 2",
+    "wikipedia": {
+      "title": "New Super Mario Bros. 2",
+      "url": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros._2"
+    },
+    "qid": "Q558621",
+    "summary": "New Super Mario Bros. 2 is a 2012 platform game developed and published by Nintendo for the Nintendo 3DS. It is the third installment in the New Super Mario Bros. series, following 2009's New Super Mario Bros.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/35/New_Super_Mario_Bros._2_box_artwork.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:New_Super_Mario_Bros._2_box_artwork.png"
+    },
+    "checkedAt": "2026-12-21T14:00:15.688Z",
+    "facts": {
+      "year": 2012,
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "platform game"
+      ]
+    }
+  },
+  "outrun-online-arcade": {
+    "key": "OutRun Online Arcade",
+    "wikipedia": {
+      "title": "OutRun Online Arcade",
+      "url": "https://en.wikipedia.org/wiki/OutRun_Online_Arcade"
+    },
+    "qid": "Q2408233",
+    "summary": "OutRun Online Arcade is a 2009 racing video game developed by Sumo Digital and published by Sega for Xbox 360 and Playstation 3. It is a home console port of the arcade game OutRun 2 SP. Gameplay involves players racing their choice of Ferrari through a selection of fifteen stages in the shortest time possible.\nThe game was released on April 15, 2009 on Xbox Live Arcade and released exclusively in Europe for the PlayStation 3 a day later via the PlayStation Network.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/08/OutrunOnline.jpg",
+      "width": 480,
+      "height": 574,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:OutrunOnline.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:15.935Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Sumo Digital"
+      ],
+      "publishers": [],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "paper-mario-the-origami-king": {
+    "key": "Paper Mario: The Origami King",
+    "wikipedia": {
+      "title": "Paper Mario: The Origami King",
+      "url": "https://en.wikipedia.org/wiki/Paper_Mario:_The_Origami_King"
+    },
+    "qid": "Q94397518",
+    "summary": "Paper Mario: The Origami King is a 2020 role-playing video game developed by Intelligent Systems and published by Nintendo for the Nintendo Switch console. Following Paper Mario: Color Splash (2016), it is the sixth game in the Paper Mario series, which is part of the larger Mario franchise. The story follows Mario and his friends as he sets out on a journey to prevent the Mushroom Kingdom from being transformed into origami.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/59/Paper_Mario_The_Origami_King.jpg",
+      "width": 480,
+      "height": 675,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Paper_Mario_The_Origami_King.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:16.224Z",
+    "facts": {
+      "year": 2020,
+      "developers": [
+        "Intelligent Systems"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action-adventure game",
+        "role-playing"
+      ]
+    }
+  },
+  "paper-mario-the-thousand-year-door": {
+    "key": "Paper Mario: The Thousand-Year Door",
+    "wikipedia": {
+      "title": "Paper Mario: The Thousand-Year Door",
+      "url": "https://en.wikipedia.org/wiki/Paper_Mario:_The_Thousand-Year_Door"
+    },
+    "qid": "Q1075255",
+    "summary": "Paper Mario: The Thousand-Year Door is a 2004 role-playing video game developed by Intelligent Systems and published by Nintendo for the GameCube. The Thousand-Year Door is the second game in the Paper Mario series following Paper Mario, and is part of the larger Mario franchise. In the game, when Mario and Princess Peach get involved in the search for a mystic treasure that holds great fortune, Peach is kidnapped by an alien group called the X-Nauts; Mario sets out to find the treasure and save the princess.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg",
+      "width": 480,
+      "height": 680,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Paper_Mario_The_Thousand-Year_Door_(artwork).jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:16.510Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "Intelligent Systems"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "role-playing",
+        "video game with LGBT character"
+      ]
+    }
+  },
+  "parasite-eve-2-hd-remaster": {
+    "key": "Parasite Eve 2 HD Remaster",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:16.922Z"
+  },
+  "parasite-eve-ii": {
+    "key": "Parasite Eve II",
+    "wikipedia": {
+      "title": "Parasite Eve II",
+      "url": "https://en.wikipedia.org/wiki/Parasite_Eve_II"
+    },
+    "qid": "Q2266405",
+    "summary": "Parasite Eve II is a 1999 action role-playing game released for the PlayStation. The game was developed and published by Square, published in Japan in 1999 and in both North America and, unlike the previous game, in PAL regions in 2000. It is the sequel to Parasite Eve and the second game in the series of the same name.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Parasite_Eve_II_Coverart.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Parasite_Eve_II_Coverart.png"
+    },
+    "checkedAt": "2026-12-21T14:00:17.179Z",
+    "facts": {
+      "year": 1999,
+      "developers": [
+        "Square"
+      ],
+      "publishers": [
+        "Square"
+      ],
+      "genres": [
+        "action role-playing game"
+      ]
+    }
+  },
+  "persona-2-eternal-punishment": {
+    "key": "Persona 2: Eternal Punishment",
+    "wikipedia": {
+      "title": "Persona 2: Eternal Punishment",
+      "url": "https://en.wikipedia.org/wiki/Persona_2:_Eternal_Punishment"
+    },
+    "qid": "Q19997467",
+    "summary": "Persona 2: Eternal Punishment  is a 2000 role-playing video game developed and published by Atlus for the PlayStation. It is a direct sequel to Persona 2: Innocent Sin and chronologically the third installment in the Persona series, a subseries of the Megami Tensei franchise. The game was later remade by Atlus for the PlayStation Portable.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/a9/Persona_2_EP_cover.jpg",
+      "width": 480,
+      "height": 456,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Persona_2_EP_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:17.453Z",
+    "facts": {
+      "year": 2000,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "role-playing",
+        "video game with LGBT character"
+      ]
+    }
+  },
+  "phantasy-star-nova": {
+    "key": "Phantasy Star Nova",
+    "wikipedia": {
+      "title": "Phantasy Star Nova",
+      "url": "https://en.wikipedia.org/wiki/Phantasy_Star_Nova"
+    },
+    "qid": "Q16267738",
+    "summary": "Phantasy Star Nova (ファンタシースター ノヴァ) is a video game for the PlayStation Vita developed by tri-Ace as an installment of the Phantasy Star game series. It was released on November 27, 2014 in Japan, while a Chinese-language version was released throughout Asia on March 26, 2015.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/ae/Phantasy_Star_Nova_cover.jpg",
+      "width": 480,
+      "height": 672,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Phantasy_Star_Nova_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:17.702Z",
+    "facts": {
+      "year": 2014,
+      "developers": [
+        "tri-Ace"
+      ],
+      "publishers": [],
+      "genres": [
+        "role-playing"
+      ]
+    }
+  },
+  "pikmin-4": {
+    "key": "Pikmin 4",
+    "wikipedia": {
+      "title": "Pikmin 4",
+      "url": "https://en.wikipedia.org/wiki/Pikmin_4"
+    },
+    "qid": "Q113956704",
+    "summary": "Pikmin 4 is a 2023 real-time strategy video game co-developed by Nintendo EPD and Eighting, and published by Nintendo. It is the fourth main installment of the Pikmin series, following Pikmin 3 (2013), and the fifth installment overall. It was released on the Nintendo Switch on July 21, 2023.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Pikmin_icon_4.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Pikmin_icon_4.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:17.957Z",
+    "facts": {
+      "year": 2023,
+      "developers": [],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "real-time strategy"
+      ]
+    }
+  },
+  "pilotwings-64": {
+    "key": "Pilotwings 64",
+    "wikipedia": {
+      "title": "Pilotwings 64",
+      "url": "https://en.wikipedia.org/wiki/Pilotwings_64"
+    },
+    "qid": "Q933524",
+    "summary": "Pilotwings 64 is a 1996 flight simulation video game developed by Nintendo and Paradigm Simulation and published by Nintendo for the Nintendo 64. It was one of three launch titles for the Nintendo 64 in Japan as well as Europe and one of two launch titles in North America, along with Super Mario 64. Pilotwings 64 is a sequel to Pilotwings for the Super Nintendo Entertainment System, which was a North American launch game for its respective console in 1991.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/94/Pilotwings_64_box.jpg",
+      "width": 480,
+      "height": 336,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Pilotwings_64_box.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:18.236Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "Nintendo"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "flight simulation"
+      ]
+    }
+  },
+  "pokemon-mystery-dungeon-explorers-of-sky": {
+    "key": "Pokémon Mystery Dungeon: Explorers of Sky",
+    "wikipedia": {
+      "title": "Pokémon Mystery Dungeon: Explorers of Sky",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Explorers_of_Sky"
+    },
+    "qid": "Q1620555",
+    "summary": "Pokémon Mystery Dungeon: Explorers of Sky is an enhanced version of Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness released for the Nintendo DS in 2009, developed by Chunsoft and published by The Pokémon Company and Nintendo. Referred to as the definitive edition to the aforementioned games, additional features include the addition of the missing Generation IV Pokémon, further character development for a few side characters in content known as Special Episodes, and a few quality of life improvements for options, items, and other gameplay and system-related features.\nIn terms of gameplay and premise, Explorers of Sky is largely similar to its predecessors, where a human-turned-Pokémon joins an exploration team, explores shifting dungeons, and fights hostile Pokémon through turn-based combat.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Explorers_of_Sky_Cover_art.jpg",
+      "width": 480,
+      "height": 430,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Explorers_of_Sky_Cover_art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:18.491Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Chunsoft"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "role-playing",
+        "roguelike"
+      ]
+    }
+  },
+  "pokemon-pokopia": {
+    "key": "Pokémon Pokopia",
+    "wikipedia": {
+      "title": "Pokémon Pokopia",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pokopia"
+    },
+    "qid": "Q136231470",
+    "summary": "Pokémon Pokopia is a social simulation game co-developed by Game Freak and Koei Tecmo's Omega Force and published by Nintendo and The Pokémon Company for the Nintendo Switch 2. It is a spin-off of the main Pokémon series. Pokémon Pokopia stars a Ditto that uses its ability to transform to imitate a human, using this ability to help cultivate the post-apocalyptic world around it and assist other Pokémon it finds along the way.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Pok%C3%A9mon_Pokopia_box_art.png",
+      "width": 480,
+      "height": 618,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Pok%C3%A9mon_Pokopia_box_art.png"
+    },
+    "checkedAt": "2026-12-21T14:00:18.759Z"
+  },
+  "pokemon-ruby-and-sapphire": {
+    "key": "Pokémon Ruby and Sapphire",
+    "wikipedia": {
+      "title": "Pokémon Ruby and Sapphire",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Ruby_and_Sapphire"
+    },
+    "qid": "Q721822",
+    "summary": "Pokémon Ruby Version and Pokémon Sapphire Version are 2002 role-playing video games developed by Game Freak for the Game Boy Advance. Although the games were published by Nintendo internationally in 2003, The Pokémon Company published them in Japan in late 2002, making them the first mainline games to have this distinction, as well as the second games to have it overall, after Pokémon Card GB2: Great Rocket-Dan Sanjō! They are the first installments in the third generation, or the \"advanced generation\", of the Pokémon video game series, and in turn the Pokémon media franchise.",
+    "cover": null,
+    "checkedAt": "2026-12-21T14:00:19.036Z",
+    "facts": {
+      "year": 2002,
+      "developers": [
+        "Game Freak"
+      ],
+      "publishers": [
+        "Nintendo",
+        "The Pokémon Company"
+      ],
+      "genres": [
+        "role-playing"
+      ]
+    }
+  },
+  "pokepark-wii-pikachus-adventure": {
+    "key": "PokéPark Wii: Pikachu's Adventure",
+    "wikipedia": {
+      "title": "PokéPark Wii: Pikachu's Adventure",
+      "url": "https://en.wikipedia.org/wiki/Pok%C3%A9Park_Wii:_Pikachu%27s_Adventure"
+    },
+    "qid": "Q2421213",
+    "summary": "PokéPark Wii: Pikachu's Adventure is a spin-off video game in the Pokémon series for the Wii, developed by Creatures Inc. and published by The Pokémon Company and Nintendo. It was released on December 5, 2009, in Japan, on July 9, 2010, in Europe, on September 23, 2010, in Australia, and on November 1, 2010, in North America.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/14/Pok%C3%A9Park_Wii_NA_Cover.png",
+      "width": 480,
+      "height": 675,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Pok%C3%A9Park_Wii_NA_Cover.png"
+    },
+    "checkedAt": "2026-12-21T14:00:19.553Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Creatures"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "prince-of-persia-2-the-shadow-and-the-flame": {
+    "key": "Prince of Persia 2: The Shadow and the Flame",
+    "wikipedia": {
+      "title": "Prince of Persia 2: The Shadow and the Flame",
+      "url": "https://en.wikipedia.org/wiki/Prince_of_Persia_2:_The_Shadow_and_the_Flame"
+    },
+    "qid": "Q906895",
+    "summary": "Prince of Persia 2: The Shadow and the Flame is a 1993 cinematic platform game released by Broderbund for MS-DOS, and later ported to Macintosh, Super NES, and FM Towns. It is the sequel to 1989's Prince of Persia, and the second installment in the Prince of Persia series. Both games were designed by Jordan Mechner, but unlike the original, he did not program the sequel himself.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/ac/Pop2-saf.JPG",
+      "width": 480,
+      "height": 569,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Pop2-saf.JPG"
+    },
+    "checkedAt": "2026-12-21T14:00:19.798Z",
+    "facts": {
+      "year": 1993,
+      "developers": [
+        "Broderbund"
+      ],
+      "publishers": [
+        "Broderbund"
+      ],
+      "genres": [
+        "platform game"
+      ]
+    }
+  },
+  "psi-ops-the-mindgate-conspiracy": {
+    "key": "Psi-Ops: The Mindgate Conspiracy",
+    "wikipedia": {
+      "title": "Psi-Ops: The Mindgate Conspiracy",
+      "url": "https://en.wikipedia.org/wiki/Psi-Ops:_The_Mindgate_Conspiracy"
+    },
+    "qid": "Q1814366",
+    "summary": "Psi-Ops: The Mindgate Conspiracy is a 2004 action-adventure video game developed by Midway for the Xbox, PlayStation 2, and Microsoft Windows. The game was developed as a means for Midway to develop new game physics capabilities. The primary game mechanic in Psi-Ops is the use of six different psychic abilities: telekinesis, remote viewing, mind drain, mind control, pyrokinesis, and aura view.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/bc/Psi-Ops_-_The_Mindgate_Conspiracy_Coverart.png",
+      "width": 480,
+      "height": 668,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Psi-Ops_-_The_Mindgate_Conspiracy_Coverart.png"
+    },
+    "checkedAt": "2026-12-21T14:00:20.053Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "Midway Games"
+      ],
+      "publishers": [
+        "Capcom",
+        "Midway Games"
+      ],
+      "genres": [
+        "third-person shooter",
+        "science fiction"
+      ]
+    }
+  },
+  "rallisport-challenge-2": {
+    "key": "RalliSport Challenge 2",
+    "wikipedia": {
+      "title": "RalliSport Challenge 2",
+      "url": "https://en.wikipedia.org/wiki/RalliSport_Challenge_2"
+    },
+    "qid": "Q2525853",
+    "summary": "RalliSport Challenge 2 is a rally racing video game developed by Digital Illusions CE and published by Microsoft Game Studios for the Xbox in 2004. Released as a sequel to the 2002 video game RalliSport Challenge, the game introduced several new features, including a career mode, additional cars, and track types with new environments, including night driving and ice racing. Digital Illusions CE developed RalliSport Challenge 2 as a completely new approach from its predecessor, with the developers aiming to create a more realistic and diverse simulation of rally racing by introducing added environmental effects and an improved car damage and handling model.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Rallisport_Challenge_2.jpg",
+      "width": 480,
+      "height": 683,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Rallisport_Challenge_2.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:20.286Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "DICE"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "ratchet-and-clank-future-a-crack-in-time": {
+    "key": "Ratchet & Clank Future: A Crack in Time",
+    "wikipedia": {
+      "title": "Ratchet & Clank Future: A Crack in Time",
+      "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future:_A_Crack_in_Time"
+    },
+    "qid": "Q2312963",
+    "summary": "Ratchet & Clank Future: A Crack in Time (known as Ratchet & Clank: A Crack in Time in most PAL countries and Ratchet & Clank Future 2 in Japan) is a 2009 third-person shooter platform video game developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation 3. It is the seventh main installment in the Ratchet & Clank series and the third in its Future saga.\nUpon release, the game received critical acclaim, with praise particularly aimed at the story, visuals, and gameplay.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/44/Ratchet_%26_Clank_Future-_A_Crack_in_Time.jpg",
+      "width": 480,
+      "height": 558,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ratchet_%26_Clank_Future-_A_Crack_in_Time.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:20.528Z"
+  },
+  "ratchet-and-clank-future-tools-of-destruction": {
+    "key": "Ratchet & Clank Future: Tools of Destruction",
+    "wikipedia": {
+      "title": "Ratchet & Clank Future: Tools of Destruction",
+      "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future:_Tools_of_Destruction"
+    },
+    "qid": "Q2322873",
+    "summary": "Ratchet & Clank Future: Tools of Destruction (known as Ratchet & Clank: Tools of Destruction in most PAL countries and Ratchet & Clank Future in Japan) is a 2007 third-person shooter platform video game developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation 3. It is the fifth main installment of the Ratchet & Clank series and the first to not be released on the PlayStation 2 or PlayStation Portable. It is the first installment of the series' Future saga.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Ratchet_%26_Clank_Future_Tools_of_Destruction_North_American_cover.png",
+      "width": 480,
+      "height": 550,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ratchet_%26_Clank_Future_Tools_of_Destruction_North_American_cover.png"
+    },
+    "checkedAt": "2026-12-21T14:00:20.753Z"
+  },
+  "ratchet-and-clank-going-commando": {
+    "key": "Ratchet & Clank: Going Commando",
+    "wikipedia": {
+      "title": "Ratchet & Clank: Going Commando",
+      "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Going_Commando"
+    },
+    "qid": "Q5725706",
+    "summary": "Ratchet & Clank: Going Commando (known as Ratchet & Clank 2: Locked and Loaded in Australia and most PAL countries) is a 2003 third-person shooter platform video game developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation 2. It is the second game in the Ratchet & Clank series, following Ratchet & Clank (2002). David Kaye reprises his role as Clank while James Arnold Taylor replaces Mikey Kelley as Ratchet.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/a4/Ratchet_and_clank_gc_image.jpg",
+      "width": 480,
+      "height": 681,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ratchet_and_clank_gc_image.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:21.047Z",
+    "facts": {
+      "year": 2003,
+      "developers": [
+        "Insomniac Games"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "platform game",
+        "third-person shooter"
+      ]
+    }
+  },
+  "rayman-3-hd": {
+    "key": "Rayman 3 HD",
+    "wikipedia": {
+      "title": "Rayman 3: Hoodlum Havoc",
+      "url": "https://en.wikipedia.org/wiki/Rayman_3:_Hoodlum_Havoc"
+    },
+    "qid": "Q1416931",
+    "summary": "Rayman 3: Hoodlum Havoc is a 2003 platform game developed and published by UbiSoft, it is the third major installment in the Rayman series and the sequel to Rayman 2: The Great Escape (1999). It follows Rayman in his quest to stop an evil Black Lum named André from taking over the world with his army of hoodlum soldiers, which includes finding a cure for his best friend Globox after he accidentally swallows André. It was released for the GameCube, PlayStation 2, Xbox and Microsoft Windows, and on OS X by Feral Interactive in 2004.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/34/Rayman_3_Box_Art.png",
+      "width": 480,
+      "height": 675,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Rayman_3_Box_Art.png"
+    },
+    "checkedAt": "2026-12-21T14:00:21.292Z",
+    "facts": {
+      "year": 2003,
+      "developers": [
+        "Ubisoft Shanghai"
+      ],
+      "publishers": [
+        "Feral Interactive"
+      ],
+      "genres": [
+        "3D platform game"
+      ]
+    }
+  },
+  "rayman-legends": {
+    "key": "Rayman Legends",
+    "wikipedia": {
+      "title": "Rayman Legends",
+      "url": "https://en.wikipedia.org/wiki/Rayman_Legends"
+    },
+    "qid": "Q2255492",
+    "summary": "Rayman Legends is a 2013 platform game developed by Ubisoft Montpellier and published by Ubisoft. It is the fifth main title in the Rayman series and the direct sequel to the 2011 game Rayman Origins. The game was released for Microsoft Windows, PlayStation 3, Xbox 360, Wii U, and PlayStation Vita platforms in August and September 2013.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Rayman_Legends_Box_Art.jpg",
+      "width": 480,
+      "height": 628,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Rayman_Legends_Box_Art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:21.554Z",
+    "facts": {
+      "year": 2013,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "2D platform game",
+        "adventure"
+      ]
+    }
+  },
+  "real-steel": {
+    "key": "Real Steel",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:22.053Z"
+  },
+  "resident-evil-code-veronica-x-hd": {
+    "key": "Resident Evil Code: Veronica X HD",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:22.730Z"
+  },
+  "resident-evil-gaiden": {
+    "key": "Resident Evil Gaiden",
+    "wikipedia": {
+      "title": "Resident Evil Gaiden",
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil_Gaiden"
+    },
+    "qid": "Q972268",
+    "summary": "Resident Evil Gaiden is a 2001 action-adventure game developed by M4 for the Game Boy Color. It was published by Capcom in Japan and North America, and by Virgin Interactive in Europe. Receiving generally mixed reviews by critics, the game marks a departure from other entries in the series, insofar as areas are explored with the playable character seen from a top-down perspective and with battles fought in first-person view.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Resident_Evil_Gaiden_Boxart.gif",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Resident_Evil_Gaiden_Boxart.gif"
+    },
+    "checkedAt": "2026-12-21T14:00:22.979Z",
+    "facts": {
+      "year": 2001,
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "resident-evil-dead-aim": {
+    "key": "Resident Evil: Dead Aim",
+    "wikipedia": {
+      "title": "Resident Evil: Dead Aim",
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil:_Dead_Aim"
+    },
+    "qid": "Q1582779",
+    "summary": "Resident Evil: Dead Aim is a 2003 light gun shooter video game developed by Cavia and published by Capcom for the PlayStation 2. It is the third Gun Survivor title in the Resident Evil series, and the fourth and final installment in the Gun Survivor series. It is also the third in the franchise to feature first-person shooting in the Resident Evil series.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Residentevildeadaim.jpg",
+      "width": 480,
+      "height": 639,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Residentevildeadaim.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:23.228Z",
+    "facts": {
+      "year": 2003,
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "light-gun shooter",
+        "video game with LGBT character"
+      ]
+    }
+  },
+  "resident-evil-the-umbrella-chronicles": {
+    "key": "Resident Evil: The Umbrella Chronicles",
+    "wikipedia": {
+      "title": "Resident Evil: The Umbrella Chronicles",
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil:_The_Umbrella_Chronicles"
+    },
+    "qid": "Q1053024",
+    "summary": "Resident Evil: The Umbrella Chronicles is an on-rails light gun shooter video game developed by Capcom and Cavia as part of the Resident Evil series. The game was released for the Wii on November 13, 2007, in North America; November 15, 2007, in Japan; and on November 30, 2007, in Europe, excluding Germany, where the game is not available due to the refusal of a USK rating and its subsequent inclusion in the index. It was followed by Resident Evil: The Darkside Chronicles.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Resident_Evil%2C_The_Umbrella_Chronicles_%282007_video_game%29.jpg",
+      "width": 480,
+      "height": 639,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Resident_Evil,_The_Umbrella_Chronicles_(2007_video_game).jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:23.486Z",
+    "facts": {
+      "year": 2007,
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "shoot 'em up",
+        "rail shooter"
+      ]
+    }
+  },
+  "resistance-fall-of-man": {
+    "key": "Resistance: Fall of Man",
+    "wikipedia": {
+      "title": "Resistance: Fall of Man",
+      "url": "https://en.wikipedia.org/wiki/Resistance:_Fall_of_Man"
+    },
+    "qid": "Q370549",
+    "summary": "Resistance: Fall of Man is a 2006 first-person shooter video game developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation 3. The game is set in an alternate history 1951, and follows Sergeant Nathan Hale as he and the human resistance forces attempt to drive a mysterious alien-like invasion out of the United Kingdom. The story continues in Resistance 2 (2008).",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/Resistance_Fall_of_Man.jpg",
+      "width": 480,
+      "height": 561,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Resistance_Fall_of_Man.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:23.756Z",
+    "facts": {
+      "year": 2006,
+      "developers": [
+        "Insomniac Games"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "first-person shooter",
+        "alternate history",
+        "science fiction",
+        "post-apocalyptic"
+      ]
+    }
+  },
+  "roblox": {
+    "key": "Roblox",
+    "wikipedia": {
+      "title": "Roblox",
+      "url": "https://en.wikipedia.org/wiki/Roblox"
+    },
+    "qid": "Q692989",
+    "summary": "Roblox ( , ROH-bloks) is an online game platform and game creation system developed by Roblox Corporation that allows users to program and play games created by themselves or other users. It was developed by David Baszucki and Erik Cassel in 2004, and released to the public in 2006. As of February 2025, the platform has reported an average of 85.3 million daily active users.",
+    "cover": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Roblox_Logo_2022.svg/500px-Roblox_Logo_2022.svg.png",
+      "width": 480,
+      "height": 89,
+      "source": "Wikipedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg"
+    },
+    "checkedAt": "2026-12-21T14:00:24.020Z",
+    "facts": {
+      "year": 2006,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "massively multiplayer online role-playing game",
+        "massively multiplayer online game",
+        "sandbox game"
+      ]
+    }
+  },
+  "rogue-galaxy": {
+    "key": "Rogue Galaxy",
+    "wikipedia": {
+      "title": "Rogue Galaxy",
+      "url": "https://en.wikipedia.org/wiki/Rogue_Galaxy"
+    },
+    "qid": "Q2441816",
+    "summary": "Rogue Galaxy is an action role-playing video game developed by Level-5 and published by Sony Computer Entertainment for the PlayStation 2. It was originally released exclusively in Japan in December 2005; a director's cut of the game with enhancements and changes was released in 2007 for North America in January, Japan in March and PAL territories in September.\nThe game follows the adventures of Jaster Rogue, a young agricultural worker living on an isolated planet, who becomes involved in a galactic conflict, and learns the fate of the entire galaxy lies in his hands.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/RG_EU_Cover_300.jpg",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:RG_EU_Cover_300.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:24.292Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Level-5"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "role-playing",
+        "science fiction",
+        "space opera"
+      ]
+    }
+  },
+  "rule-of-rose": {
+    "key": "Rule of Rose",
+    "wikipedia": {
+      "title": "Rule of Rose",
+      "url": "https://en.wikipedia.org/wiki/Rule_of_Rose"
+    },
+    "qid": "Q1516526",
+    "summary": "Rule of Rose is a 2006 survival horror video game developed by Punchline and published by Sony Computer Entertainment for the PlayStation 2. Set in Britain in 1930, the plot revolves around a nineteen-year-old woman named Jennifer, who finds herself trapped in a world dominated by young girls who have formed a social hierarchy known as the Red Crayon Aristocrats. The game was published by Atlus USA in North America and 505 GameStreet in Europe.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/RuleofRose.jpg",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:RuleofRose.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:24.562Z",
+    "facts": {
+      "year": 2006,
+      "developers": [
+        "Punchline"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment",
+        "505 Games"
+      ],
+      "genres": [
+        "psychological horror fiction"
+      ]
+    }
+  },
+  "saint-seiya-the-hades": {
+    "key": "Saint Seiya: The Hades",
+    "wikipedia": {
+      "title": "Saint Seiya: The Hades",
+      "url": "https://en.wikipedia.org/wiki/Saint_Seiya:_The_Hades"
+    },
+    "qid": "Q3790112",
+    "summary": "Saint Seiya: The Hades is a three-dimensional fighting video game developed by Dimps and published by Namco Bandai Games for PlayStation 2 released in PAL regions on September 29, 2006 and Japan on February 1, 2007.  It is the seventh video game based on the Saint Seiya franchise written by Masami Kurumada.\nA direct sequel to Saint Seiya: The Sanctuary and developed by the same team, Saint Seiya: The Hades uses the same graphics engine as its predecessor while improving certain criticisms of gameplay and adding a new narrative arc.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Saint_Seiya_The_Hades_cover.jpg",
+      "width": 480,
+      "height": 681,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Saint_Seiya_The_Hades_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:24.810Z",
+    "facts": {
+      "year": 2007,
+      "developers": [
+        "Dimps"
+      ],
+      "publishers": [
+        "Namco Bandai Games Europe SAS",
+        "Bandai Namco Entertainment"
+      ],
+      "genres": [
+        "fighting game"
+      ]
+    }
+  },
+  "scarface-the-world-is-yours": {
+    "key": "Scarface: The World Is Yours",
+    "wikipedia": {
+      "title": "Scarface: The World Is Yours",
+      "url": "https://en.wikipedia.org/wiki/Scarface:_The_World_Is_Yours"
+    },
+    "qid": "Q1139501",
+    "summary": "Scarface: The World Is Yours is a 2006 action-adventure video game developed by Radical Entertainment for the PlayStation 2, Xbox, and Windows, and published by Vivendi Games. It is based on the 1983 film of the same name written by Oliver Stone and directed by Brian De Palma. In 2007, a version with enhanced graphics was released for the Wii.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/The_World_is_Yours.jpg",
+      "width": 480,
+      "height": 684,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:The_World_is_Yours.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:25.059Z",
+    "facts": {
+      "year": 2006,
+      "developers": [
+        "Radical Entertainment"
+      ],
+      "publishers": [],
+      "genres": [
+        "third-person shooter"
+      ]
+    }
+  },
+  "sengoku-basara-4-sumeragi": {
+    "key": "Sengoku Basara 4 Sumeragi",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:25.499Z"
+  },
+  "shadow-of-rome": {
+    "key": "Shadow of Rome",
+    "wikipedia": {
+      "title": "Shadow of Rome",
+      "url": "https://en.wikipedia.org/wiki/Shadow_of_Rome"
+    },
+    "qid": "Q2705374",
+    "summary": "Shadow of Rome is a 2005 action-adventure video game with stealth elements for the PlayStation 2. Developed and published by Capcom, it was released in Europe, North America, and Australasia in February, and in Japan in March.\nThe plot is a fictional version of the assassination of Julius Caesar, focusing on two characters; Agrippa, a soldier whose father is accused of murdering Caesar, and who is forced to fight in the gladiatorial arenas, and Octavianus, who sets about proving Agrippa's father's innocence.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/Shadow_of_Rome_cover.png",
+      "width": 480,
+      "height": 683,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Shadow_of_Rome_cover.png"
+    },
+    "checkedAt": "2026-12-21T14:00:25.730Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "action-adventure game",
+        "fighting game",
+        "action game"
+      ]
+    }
+  },
+  "shadow-tower-abyss": {
+    "key": "Shadow Tower Abyss",
+    "wikipedia": {
+      "title": "Shadow Tower Abyss",
+      "url": "https://en.wikipedia.org/wiki/Shadow_Tower_Abyss"
+    },
+    "qid": "Q7460610",
+    "summary": "Shadow Tower Abyss is a role-playing video game developed and published by FromSoftware for the PlayStation 2. The game is a sequel to Shadow Tower and features a number of genre and mechanical elements that can also be found in Demon's Souls and the King's Field series. Shadow Tower Abyss was announced on 22 August 2001 and released in Japan on 23 October 2003.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/01/Shadow_Tower_Abyss.jpg",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Shadow_Tower_Abyss.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:25.991Z",
+    "facts": {
+      "year": 2003,
+      "developers": [
+        "FromSoftware"
+      ],
+      "publishers": [
+        "FromSoftware"
+      ],
+      "genres": [
+        "role-playing"
+      ]
+    }
+  },
+  "sheep-dog-n-wolf": {
+    "key": "Sheep, Dog 'n' Wolf",
+    "wikipedia": {
+      "title": "Sheep, Dog 'n' Wolf",
+      "url": "https://en.wikipedia.org/wiki/Sheep,_Dog_%27n%27_Wolf"
+    },
+    "qid": "Q391468",
+    "summary": "Sheep, Dog 'n' Wolf (released as Looney Tunes: Sheep Raider in North America) is a 2001 puzzle-platformer stealth video game developed by Infogrames Lyon House and published by Infogrames for Microsoft Windows and PlayStation.\nThe game is based on the Warner Bros. series of Looney Tunes cartoons featuring Ralph Wolf and Sam Sheepdog.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/Sheep_Dog_n_Wolf.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Sheep_Dog_n_Wolf.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:26.261Z",
+    "facts": {
+      "year": 2001,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "puzzle-platformer",
+        "stealth game"
+      ]
+    }
+  },
+  "shin-megami-tensei-iv": {
+    "key": "Shin Megami Tensei IV",
+    "wikipedia": {
+      "title": "Shin Megami Tensei IV",
+      "url": "https://en.wikipedia.org/wiki/Shin_Megami_Tensei_IV"
+    },
+    "qid": "Q3959542",
+    "summary": "Shin Megami Tensei IV is a role-playing video game developed and published by Atlus for the Nintendo 3DS. The game is the fourth mainline entry in the Shin Megami Tensei series, the central series of the Megami Tensei franchise, though no direct story connection exists to previous entries. It was released in May and July 2013 for Japan and North America respectively. It was released digitally in PAL territories (via Sega Europe) in October 2014.",
+    "cover": null,
+    "checkedAt": "2026-12-21T14:00:26.510Z",
+    "facts": {
+      "year": 2013,
+      "developers": [],
+      "publishers": [
+        "Deep Silver"
+      ],
+      "genres": [
+        "role-playing",
+        "turn-based Japanese role-playing game",
+        "cyberpunk",
+        "science fiction"
+      ]
+    }
+  },
+  "shining-force-iii": {
+    "key": "Shining Force III",
+    "wikipedia": {
+      "title": "Shining Force III",
+      "url": "https://en.wikipedia.org/wiki/Shining_Force_III"
+    },
+    "qid": "Q3281068",
+    "summary": "Shining Force III is a tactical role-playing game released for the Sega Saturn. In Japan, Shining Force III was a video game released in three parts across three discs - Scenario 1, Scenario 2, and Scenario 3 - released individually across late 1997 and 1998. Game data could be saved and transferred forward to later scenarios in order to influence events and obtain rewards in-game, a mechanic marketed as the \"Synchronicity system\".",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/Shining_Force_III_cover.jpg",
+      "width": 480,
+      "height": 732,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Shining_Force_III_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:26.788Z",
+    "facts": {
+      "year": 1997,
+      "developers": [
+        "Camelot Software Planning"
+      ],
+      "publishers": [],
+      "genres": [
+        "strategy",
+        "tactical role-playing game"
+      ]
+    }
+  },
+  "sleeping-dogs": {
+    "key": "Sleeping Dogs",
+    "wikipedia": {
+      "title": "Sleeping Dogs (video game)",
+      "url": "https://en.wikipedia.org/wiki/Sleeping_Dogs_(video_game)"
+    },
+    "qid": "Q960786",
+    "summary": "Sleeping Dogs is a 2012 action-adventure game developed by United Front Games and published by Square Enix. The game was released for PlayStation 3, Windows, and Xbox 360 in August 2012. Set in contemporary Hong Kong, the story follows Wei Shen, a Hong Kong-American police officer and martial artist who goes undercover and infiltrates the Sun On Yee Triad organization.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/90/Sleeping_Dogs_-_Square_Enix_video_game_cover.jpg",
+      "width": 480,
+      "height": 632,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Sleeping_Dogs_-_Square_Enix_video_game_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:00:27.093Z",
+    "facts": {
+      "year": 2012,
+      "developers": [
+        "United Front Games"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "genres": [
+        "third-person shooter"
+      ]
+    }
+  },
+  "space-rangers-hd-a-war-apart": {
+    "key": "Space Rangers HD: A War Apart",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:27.591Z"
+  },
+  "splinter-cell": {
+    "key": "Splinter Cell",
+    "wikipedia": null,
+    "checkedAt": "2026-12-21T14:00:27.996Z"
+  },
+  "splinter-cell-blacklist": {
+    "key": "Splinter Cell: Blacklist",
+    "wikipedia": {
+      "title": "Tom Clancy's Splinter Cell: Blacklist",
+      "url": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_Splinter_Cell:_Blacklist"
+    },
+    "qid": "Q1955277",
+    "summary": "Tom Clancy's Splinter Cell: Blacklist is a 2013 action-adventure stealth game developed by Ubisoft Toronto and published for Playstation 3, Xbox 360, Wii U and Microsoft Windows by Ubisoft. \nAdditionally, the game can be purchased from the Xbox digital store and played on Xbox One and Xbox Series consoles through the Xbox backwards compatibility program.\nThe game is the sequel to Splinter Cell: Conviction and the seventh installment of the Splinter Cell series.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Tom_Clancy%27s_Splinter_Cell_Blacklist_box_art.png",
+      "width": 480,
+      "height": 628,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Tom_Clancy%27s_Splinter_Cell_Blacklist_box_art.png"
+    },
+    "checkedAt": "2026-12-21T14:00:28.255Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "Ubisoft Toronto"
+      ],
+      "publishers": [],
+      "genres": [
+        "action-adventure game",
+        "stealth game"
+      ]
+    }
+  },
+  "star-wars-rogue-squadron": {
+    "key": "Star Wars: Rogue Squadron",
+    "wikipedia": {
+      "title": "Star Wars: Rogue Squadron",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Rogue_Squadron"
+    },
+    "qid": "Q54297",
+    "summary": "Star Wars: Rogue Squadron or Star Wars: Rogue Squadron 3D is an arcade-style flight action game co-developed by Factor 5 and LucasArts. The first of the Rogue Squadron trilogy, it was published by LucasArts and released for Microsoft Windows and Nintendo 64 in December 1998. The game's story was influenced by the Star Wars: X-wing – Rogue Squadron comics and is set in the fictional Star Wars galaxy, taking place primarily between events in the films Star Wars and The Empire Strikes Back.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Star-wars-rogue-squadron.jpg",
+      "width": 480,
+      "height": 424,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Star-wars-rogue-squadron.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:00.891Z",
+    "facts": {
+      "year": 1998,
+      "developers": [
+        "Factor 5",
+        "Lucasfilm Games"
+      ],
+      "publishers": [
+        "Lucasfilm Games",
+        "Nintendo"
+      ],
+      "genres": [
+        "action game",
+        "shooter game"
+      ]
+    }
+  },
+  "star-wars-shadows-of-the-empire": {
+    "key": "Star Wars: Shadows of the Empire",
+    "wikipedia": {
+      "title": "Star Wars: Shadows of the Empire (video game)",
+      "url": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+    },
+    "qid": "Q55263",
+    "summary": "Star Wars: Shadows of the Empire is a 1996 action video game developed by LucasArts and published by Nintendo for the Nintendo 64.  It is primarily a third-person shooter, with multiple types of vehicular combat and third-person shooting sequences. A version for Windows was released by LucasArts in 1997.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Star_Wars_-_Shadows_of_the_Empire_Coverart.png",
+      "width": 480,
+      "height": 617,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Star_Wars_-_Shadows_of_the_Empire_Coverart.png"
+    },
+    "checkedAt": "2026-12-21T14:01:01.133Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "Lucasfilm Games"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action game"
+      ]
+    }
+  },
+  "street-fighter-alpha-2": {
+    "key": "Street Fighter Alpha 2",
+    "wikipedia": {
+      "title": "Street Fighter Alpha 2",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_Alpha_2"
+    },
+    "qid": "Q2422795",
+    "summary": "Street Fighter Alpha 2, known as Street Fighter Zero 2 in Japan, Asia, South America, and Oceania, is a 1996 fighting game developed and published by Capcom for arcades. The game is the sequel to the previous year's Street Fighter Alpha: Warriors' Dreams and features a number of improvements, such as new attacks, stages, endings, and gameplay features. It was ported to the PlayStation, Sega Saturn and Super Nintendo home consoles globally in 1996, and later a Windows port.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Street_Fighter_Alpha_2_flyer.png",
+      "width": 480,
+      "height": 624,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Street_Fighter_Alpha_2_flyer.png"
+    },
+    "checkedAt": "2026-12-21T14:01:01.395Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "fighting game"
+      ]
+    }
+  },
+  "super-mario-3d-world-bowsers-fury": {
+    "key": "Super Mario 3D World + Bowser's Fury",
+    "wikipedia": {
+      "title": "Super Mario 3D World",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_3D_World"
+    },
+    "qid": "Q13426947",
+    "summary": "Super Mario 3D World is a 2013 platform game developed and published by Nintendo for the Wii U. It is the sixth original 3D platform game in the Super Mario series and the sequel to Super Mario 3D Land (2011). The game was re-released for the Nintendo Switch as Super Mario 3D World + Bowser's Fury in February 2021. \nPlayers control Mario and his friends as they attempt to rescue fairy-like creatures called Sprixies from Bowser, who invades the realm known as the Sprixie Kingdom.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Super_Mario_3D_World_box_art.jpg",
+      "width": 480,
+      "height": 678,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Super_Mario_3D_World_box_art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:01.668Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "EAD Tokyo Group No. 2"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "platform game"
+      ]
+    }
+  },
+  "super-mario-bros-35": {
+    "key": "Super Mario Bros. 35",
+    "wikipedia": {
+      "title": "Super Mario Bros. 35",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._35"
+    },
+    "qid": "Q98893727",
+    "summary": "Super Mario Bros. 35 was a 2020 online multiplayer battle royale platform game developed by Arika and published by Nintendo for the Nintendo Switch. Part of the celebration of the 35th anniversary of Super Mario Bros.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/13/Super_Mario_Bros_35.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Super_Mario_Bros_35.png"
+    },
+    "checkedAt": "2026-12-21T14:01:01.936Z",
+    "facts": {
+      "year": 2020,
+      "developers": [
+        "Arika"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "platform game",
+        "battle royale game"
+      ]
+    }
+  },
+  "super-mario-rpg": {
+    "key": "Super Mario RPG",
+    "wikipedia": {
+      "title": "Super Mario RPG",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_RPG"
+    },
+    "qid": "Q1063119",
+    "summary": "Super Mario RPG: Legend of the Seven Stars is a 1996 role-playing video game developed by Square and published by Nintendo for the Super Nintendo Entertainment System (SNES). It was the final Mario game for the SNES, and was directed by Chihiro Fujioka and Yoshihiko Maekawa, produced by Shigeru Miyamoto, and scored by Yoko Shimomura.\nSuper Mario RPG's story focuses on Mario and his friends as they seek to defeat the Smithy Gang, who have crashed into their world and scattered the seven star pieces of Star Road.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/89/SuperMarioRPGSNESCoverArtUS.jpg",
+      "width": 480,
+      "height": 334,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:SuperMarioRPGSNESCoverArtUS.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:02.190Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "Square"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action role-playing game",
+        "turn-based Japanese role-playing game"
+      ]
+    }
+  },
+  "super-mario-rpg-legend-of-the-seven-stars": {
+    "key": "Super Mario RPG: Legend of the Seven Stars",
+    "wikipedia": {
+      "title": "Super Mario RPG",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_RPG"
+    },
+    "qid": "Q1063119",
+    "summary": "Super Mario RPG: Legend of the Seven Stars is a 1996 role-playing video game developed by Square and published by Nintendo for the Super Nintendo Entertainment System (SNES). It was the final Mario game for the SNES, and was directed by Chihiro Fujioka and Yoshihiko Maekawa, produced by Shigeru Miyamoto, and scored by Yoko Shimomura.\nSuper Mario RPG's story focuses on Mario and his friends as they seek to defeat the Smithy Gang, who have crashed into their world and scattered the seven star pieces of Star Road.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/89/SuperMarioRPGSNESCoverArtUS.jpg",
+      "width": 480,
+      "height": 334,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:SuperMarioRPGSNESCoverArtUS.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:02.411Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "Square"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action role-playing game",
+        "turn-based Japanese role-playing game"
+      ]
+    }
+  },
+  "syndicate": {
+    "key": "Syndicate",
+    "wikipedia": {
+      "title": "Syndicate (1993 video game)",
+      "url": "https://en.wikipedia.org/wiki/Syndicate_(1993_video_game)"
+    },
+    "qid": "Q1545458",
+    "summary": "Syndicate is an isometric real-time tactics and strategic game from Bullfrog Productions created in 1993, and initially released for MS-DOS , Mac OS, and the Amiga. It is the first game in the Syndicate series. Set in a dystopian future in which corporations have replaced governments, Syndicate puts the player in control of a corporation vying for global dominance.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4b/Syndicate_Coverart.png",
+      "width": 480,
+      "height": 608,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Syndicate_Coverart.png"
+    },
+    "checkedAt": "2026-12-21T14:01:03.028Z",
+    "facts": {
+      "year": 1993,
+      "developers": [
+        "Bullfrog Productions"
+      ],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "genres": [
+        "shoot 'em up",
+        "real-time tactics",
+        "strategy",
+        "cyberpunk"
+      ]
+    }
+  },
+  "tatsunoko-vs-capcom-ultimate-all-stars": {
+    "key": "Tatsunoko vs. Capcom: Ultimate All-Stars",
+    "wikipedia": {
+      "title": "Tatsunoko vs. Capcom",
+      "url": "https://en.wikipedia.org/wiki/Tatsunoko_vs._Capcom"
+    },
+    "qid": "Q2556692",
+    "summary": "Tatsunoko vs. Capcom is a crossover fighting game developed by Eighting and published by Capcom. The game features characters from both Capcom's video game franchises and various anime series produced by Tatsunoko Production.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Tatsunoko_Vs_Capcom_box_artwork.png",
+      "width": 480,
+      "height": 678,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Tatsunoko_Vs_Capcom_box_artwork.png"
+    },
+    "checkedAt": "2026-12-21T14:01:03.295Z",
+    "facts": {
+      "year": 2008,
+      "developers": [
+        "Eighting"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "fighting game",
+        "crossover fiction"
+      ]
+    }
+  },
+  "test-drive-unlimited": {
+    "key": "Test Drive Unlimited",
+    "wikipedia": {
+      "title": "Test Drive Unlimited",
+      "url": "https://en.wikipedia.org/wiki/Test_Drive_Unlimited"
+    },
+    "qid": "Q853941",
+    "summary": "Test Drive Unlimited is a 2006 racing video game developed by Eden Games for Xbox 360 and Windows, with Atari Melbourne House developed the PlayStation 2 and PlayStation Portable versions, and published by Atari. Being the eighteenth entry in the Test Drive series, Unlimited serves as a reboot of the franchise, discarding the continuity of the previous games. The game features over 125 licensed sports cars and motorcycles and the terrain is modeled after the Hawaiian island of Oʻahu that features over 1,000 miles (1,600 km) of roads and highways.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Test_Drive_Unlimited_boxart.jpg",
+      "width": 480,
+      "height": 720,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Test_Drive_Unlimited_boxart.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:03.550Z",
+    "facts": {
+      "year": 2006,
+      "developers": [],
+      "publishers": [
+        "Atari"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "the-chronicles-of-riddick-escape-from-butcher-bay": {
+    "key": "The Chronicles of Riddick: Escape from Butcher Bay",
+    "wikipedia": {
+      "title": "The Chronicles of Riddick: Escape from Butcher Bay",
+      "url": "https://en.wikipedia.org/wiki/The_Chronicles_of_Riddick:_Escape_from_Butcher_Bay"
+    },
+    "qid": "Q1071800",
+    "summary": "The Chronicles of Riddick: Escape from Butcher Bay is a first-person shooter and stealth video game developed by Starbreeze Studios and Tigon Studios and published by Vivendi Universal Games. Released for the Xbox and Microsoft Windows in 2004, the game's story is a prequel to the futuristic science fiction film Pitch Black. Actor Vin Diesel—who was involved in the game's development—reprises his role as that film's protagonist, Richard B. Riddick.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/38/RiddickButcherBay.jpg",
+      "width": 480,
+      "height": 585,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:RiddickButcherBay.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:04.030Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "Starbreeze Studios"
+      ],
+      "publishers": [
+        "Vivendi Games"
+      ],
+      "genres": [
+        "first-person shooter",
+        "science fiction"
+      ]
+    }
+  },
+  "the-house-of-the-dead-4": {
+    "key": "The House of the Dead 4",
+    "wikipedia": {
+      "title": "The House of the Dead 4",
+      "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_4"
+    },
+    "qid": "Q2698836",
+    "summary": "The House of the Dead 4 is a  light gun shooter arcade game developed by Wow Entertainment and published by Sega. and the fourth installment of the House of the Dead video game series, developed by Sega. The game takes place between the events of The House of the Dead 2 and The House of the Dead III, and introduced several new gameplay concepts.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/House_of_the_Dead_4_logo.jpg",
+      "width": 480,
+      "height": 261,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:House_of_the_Dead_4_logo.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:04.273Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Sega Wow"
+      ],
+      "publishers": [],
+      "genres": [
+        "rail shooter"
+      ]
+    }
+  },
+  "the-house-of-the-dead-4-special": {
+    "key": "The House of the Dead 4 Special",
+    "wikipedia": {
+      "title": "The House of the Dead 4",
+      "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_4"
+    },
+    "qid": "Q2698836",
+    "summary": "The House of the Dead 4 is a  light gun shooter arcade game developed by Wow Entertainment and published by Sega. and the fourth installment of the House of the Dead video game series, developed by Sega. The game takes place between the events of The House of the Dead 2 and The House of the Dead III, and introduced several new gameplay concepts.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/House_of_the_Dead_4_logo.jpg",
+      "width": 480,
+      "height": 261,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:House_of_the_Dead_4_logo.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:04.491Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Sega Wow"
+      ],
+      "publishers": [],
+      "genres": [
+        "rail shooter"
+      ]
+    }
+  },
+  "the-house-of-the-dead-iii": {
+    "key": "The House of the Dead III",
+    "wikipedia": {
+      "title": "The House of the Dead III",
+      "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_III"
+    },
+    "qid": "Q2409688",
+    "summary": "The House of the Dead III is a 2002 light gun shooter video game developed by Wow Entertainment and published by Sega for arcades. The third installment of the House of the Dead series, it continues the story of the previous games and introduces new gameplay concepts. The game's secondary protagonist is Lisa Rogan, daughter of Thomas Rogan and Sophie Richards.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/08/The_House_of_the_Dead_III_Poster.png",
+      "width": 480,
+      "height": 678,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:The_House_of_the_Dead_III_Poster.png"
+    },
+    "checkedAt": "2026-12-21T14:01:04.783Z",
+    "facts": {
+      "year": 2002,
+      "developers": [
+        "Sega Wow"
+      ],
+      "publishers": [],
+      "genres": [
+        "shoot 'em up",
+        "post-apocalyptic"
+      ]
+    }
+  },
+  "the-king-of-fighters-xii": {
+    "key": "The King of Fighters XII",
+    "wikipedia": {
+      "title": "The King of Fighters XII",
+      "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters_XII"
+    },
+    "qid": "Q1071062",
+    "summary": "The King of Fighters XII (KOF XII) is a 2009 fighting game developed and published by SNK Playmore for arcades. It is the twelfth installment in The King of Fighters series of fighting games, following The King of Fighters XI (2005). Built on Taito Type X2 hardware, home ports were released for Xbox 360 and PlayStation 3.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/The_King_of_Fighters_XII_%28flyer%29.jpg",
+      "width": 480,
+      "height": 678,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:The_King_of_Fighters_XII_(flyer).jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:05.044Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "SNK"
+      ],
+      "publishers": [
+        "SNK"
+      ],
+      "genres": [
+        "fighting game"
+      ]
+    }
+  },
+  "the-last-story": {
+    "key": "The Last Story",
+    "wikipedia": {
+      "title": "The Last Story",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Story"
+    },
+    "qid": "Q1780896",
+    "summary": "The Last Story is an action role-playing game developed by Mistwalker and AQ Interactive and published by Nintendo for the Wii. It was released in Japan in January 2011, Europe in February 2012 and North America by Xseed Games in August 2012. The Last Story takes place upon the island fortress of Lazulis, in a world that is slowly being drained of life by an unknown force.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/Last_Story_Box_Art.jpg",
+      "width": 480,
+      "height": 682,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Last_Story_Box_Art.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:05.300Z",
+    "facts": {
+      "year": 2011,
+      "developers": [
+        "Mistwalker",
+        "Kandava",
+        "Battle of Hokuetsu"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "role-playing"
+      ]
+    }
+  },
+  "the-legend-of-spyro-dawn-of-the-dragon": {
+    "key": "The Legend of Spyro: Dawn of the Dragon",
+    "wikipedia": {
+      "title": "The Legend of Spyro: Dawn of the Dragon",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Spyro:_Dawn_of_the_Dragon"
+    },
+    "qid": "Q1779348",
+    "summary": "The Legend of Spyro: Dawn of the Dragon (French: La Légende de Spyro: Naissance d'un dragon) is a 2008 action-adventure video game in the Spyro series. It is the third and final installment in The Legend of Spyro trilogy and the sequel to The Legend of Spyro: The Eternal Night (2007), marking the tenth anniversary of the game series. The game was released for the PlayStation 2, PlayStation 3, Xbox 360, Wii, and mobile.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spyro_Dawn_of_the_DragonCover.webp",
+      "width": 480,
+      "height": 720,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Spyro_Dawn_of_the_DragonCover.webp"
+    },
+    "checkedAt": "2026-12-21T14:01:05.541Z",
+    "facts": {
+      "year": 2008,
+      "developers": [
+        "Étranges Libellules",
+        "The Mighty Troglodytes"
+      ],
+      "publishers": [],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "the-legend-of-zelda-twilight-princess-hd": {
+    "key": "The Legend of Zelda: Twilight Princess HD",
+    "wikipedia": {
+      "title": "The Legend of Zelda: Twilight Princess",
+      "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Twilight_Princess"
+    },
+    "qid": "Q735613",
+    "summary": "The Legend of Zelda: Twilight Princess is a 2006 action-adventure game developed and published by Nintendo for the GameCube and Wii. Originally planned for release exclusively on the GameCube in November 2005, Nintendo delayed the release to refine the game, add more content and port it to the Wii. The Wii version was a launch game in North America in November 2006 and in Japan, Europe and Australia the following month.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
+      "width": 480,
+      "height": 680,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:05.830Z"
+  },
+  "the-suffering": {
+    "key": "The Suffering",
+    "wikipedia": {
+      "title": "The Suffering (video game)",
+      "url": "https://en.wikipedia.org/wiki/The_Suffering_(video_game)"
+    },
+    "qid": "Q579105",
+    "summary": "The Suffering is a first-person/third-person shooter horror video game developed by Surreal Software for PlayStation 2, Xbox and Microsoft Windows. Stan Winston studios helped with the game's design. The game was published by Midway Games for PlayStation 2 and Xbox.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Suffering_coverart.jpg",
+      "width": 480,
+      "height": 617,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:The_Suffering_coverart.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:06.086Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "Surreal Software"
+      ],
+      "publishers": [
+        "Midway Games"
+      ],
+      "genres": [
+        "psychological horror fiction",
+        "third-person shooter",
+        "first-person shooter"
+      ]
+    }
+  },
+  "theme-park": {
+    "key": "Theme Park",
+    "wikipedia": {
+      "title": "Theme Park (video game)",
+      "url": "https://en.wikipedia.org/wiki/Theme_Park_(video_game)"
+    },
+    "qid": "Q1543280",
+    "summary": "Theme Park is a construction and management simulation video game developed by Bullfrog Productions and published by Electronic Arts in 1994. The game is the first installment in Bullfrog's Theme series and their Designer Series. The player designs and operates an amusement park, with the goal of making money and creating theme parks worldwide.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/de/Theme_Park_cover.jpg",
+      "width": 480,
+      "height": 617,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Theme_Park_cover.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:06.347Z",
+    "facts": {
+      "year": 1995,
+      "developers": [
+        "Bullfrog Productions"
+      ],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "genres": [
+        "construction and management simulation"
+      ]
+    }
+  },
+  "tony-hawks-proving-ground": {
+    "key": "Tony Hawk's Proving Ground",
+    "wikipedia": {
+      "title": "Tony Hawk's Proving Ground",
+      "url": "https://en.wikipedia.org/wiki/Tony_Hawk%27s_Proving_Ground"
+    },
+    "qid": "Q2539807",
+    "summary": "Tony Hawk's Proving Ground is a 2007 skateboarding video game developed by Neversoft for the PlayStation 3 and Xbox 360, Vicarious Visions for the Nintendo DS, and by Page 44 Studios for the PlayStation 2 and Wii. Proving Ground is the ninth installment in the Tony Hawk's series, and the last to be developed by Neversoft as the franchise was then transferred to Robomodo, and Neversoft was later shut down after being merged into Infinity Ward in 2014.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Tony-hawk-ground.JPG",
+      "width": 480,
+      "height": 589,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Tony-hawk-ground.JPG"
+    },
+    "checkedAt": "2026-12-21T14:01:06.685Z",
+    "facts": {
+      "year": 2007,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "sports"
+      ]
+    }
+  },
+  "toy-story-2-buzz-lightyear-to-the-rescue": {
+    "key": "Toy Story 2: Buzz Lightyear to the Rescue",
+    "wikipedia": {
+      "title": "Toy Story 2: Buzz Lightyear to the Rescue",
+      "url": "https://en.wikipedia.org/wiki/Toy_Story_2:_Buzz_Lightyear_to_the_Rescue"
+    },
+    "qid": "Q2709135",
+    "summary": "Toy Story 2: Buzz Lightyear to the Rescue is a 1999 platform game developed by Traveller's Tales and published by Activision and Disney Interactive. Based on Disney and Pixar's computer-animated film Toy Story 2, it was released for Nintendo 64, PlayStation, Microsoft Windows, and Macintosh in late 1999, while a Dreamcast version followed in 2000. The computer versions were released under the title Disney/Pixar's Action Game, Toy Story 2.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/21/Buzz_Lightyear_to_the_Rescue_art.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Buzz_Lightyear_to_the_Rescue_art.png"
+    },
+    "checkedAt": "2026-12-21T14:01:06.961Z",
+    "facts": {
+      "year": 1999,
+      "developers": [
+        "Traveller's Tales"
+      ],
+      "publishers": [],
+      "genres": [
+        "platform game"
+      ]
+    }
+  },
+  "twisted-metal-2": {
+    "key": "Twisted Metal 2",
+    "wikipedia": {
+      "title": "Twisted Metal 2",
+      "url": "https://en.wikipedia.org/wiki/Twisted_Metal_2"
+    },
+    "qid": "Q2367032",
+    "summary": "Twisted Metal 2 is a vehicular combat video game developed by SingleTrac and published by Sony Computer Entertainment. The second game in the Twisted Metal series, it was originally released in 1996 for PlayStation and Windows.\nThe Microsoft Windows version features slightly cut-down graphics compared to the PlayStation version but doesn't require a 3D accelerator video card.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Twisted_Metal_2.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Twisted_Metal_2.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:07.237Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "SingleTrac",
+        "989 Studios"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "vehicular combat game"
+      ]
+    }
+  },
+  "valkyrie-profile-2-silmeria": {
+    "key": "Valkyrie Profile 2: Silmeria",
+    "wikipedia": {
+      "title": "Valkyrie Profile 2: Silmeria",
+      "url": "https://en.wikipedia.org/wiki/Valkyrie_Profile_2:_Silmeria"
+    },
+    "qid": "Q2661308",
+    "summary": "Valkyrie Profile 2: Silmeria (Japanese: ヴァルキリープロファイル2 シルメリア) is the second installment of the Valkyrie Profile series, which was developed by tri-Ace and published by Square Enix. It was released for PlayStation 2 in 2006 in Japan and North America, and in 2007 in Australia and Europe. It went on to be re-released as a Square Enix \"Ultimate Release\".",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/Valkyrie_Profile_Silmeria_logo.jpeg",
+      "width": 480,
+      "height": 676,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Valkyrie_Profile_Silmeria_logo.jpeg"
+    },
+    "checkedAt": "2026-12-21T14:01:07.495Z",
+    "facts": {
+      "year": 2006,
+      "developers": [
+        "tri-Ace"
+      ],
+      "publishers": [
+        "Square Enix"
+      ],
+      "genres": [
+        "role-playing"
+      ]
+    }
+  },
+  "vigilante-8": {
+    "key": "Vigilante 8",
+    "wikipedia": {
+      "title": "Vigilante 8",
+      "url": "https://en.wikipedia.org/wiki/Vigilante_8"
+    },
+    "qid": "Q2988273",
+    "summary": "Vigilante 8 is a 1998 vehicular combat game developed by Luxoflux and published by Activision for PlayStation, Nintendo 64, and Game Boy Color. V8 began life as a port of Interstate '76, but soon spun off into its own entity. Console versions received favorable reviews, and its sequel, Vigilante 8: 2nd Offense, was quickly commissioned and released just over a year later.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/83/Vigilante_8.jpg",
+      "width": 480,
+      "height": 475,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Vigilante_8.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:07.779Z",
+    "facts": {
+      "year": 1999,
+      "developers": [
+        "Luxoflux"
+      ],
+      "publishers": [],
+      "genres": [
+        "vehicular combat game"
+      ]
+    }
+  },
+  "virtua-cop-3": {
+    "key": "Virtua Cop 3",
+    "wikipedia": {
+      "title": "Virtua Cop 3",
+      "url": "https://en.wikipedia.org/wiki/Virtua_Cop_3"
+    },
+    "qid": "Q7934911",
+    "summary": "Virtua Cop 3 is a light gun shooter developed and published by Sega. The third and final game from Sega's Virtua Cop franchise, it was released exclusively for arcades in 2003. The game was released in standard and deluxe cabinet formats and runs on Sega Chihiro arcade hardware.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Virtuacop3.jpg",
+      "width": 480,
+      "height": 681,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Virtuacop3.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:08.042Z",
+    "facts": {
+      "year": 2003,
+      "developers": [
+        "Sega AM2"
+      ],
+      "publishers": [],
+      "genres": [
+        "light-gun shooter"
+      ]
+    }
+  },
+  "wipeout-pure": {
+    "key": "WipEout Pure",
+    "wikipedia": {
+      "title": "Wipeout Pure",
+      "url": "https://en.wikipedia.org/wiki/Wipeout_Pure"
+    },
+    "qid": "Q3009561",
+    "summary": "Wipeout Pure (stylised as wipE′out pṳrE) is a 2005 racing video game developed by Studio Liverpool and published by Sony Computer Entertainment for the PlayStation Portable. It was released as a launch title for the platform in North America and PAL territories, in March and September respectively. The sixth installment of the Wipeout series, following Wipeout Fusion (2002), the game takes place in the year 2197, exactly 100 years after the events of Wipeout 2097 (1996), and revolves around players competing in the FX300 anti-gravity racing league.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/8e/Wipeoutpure.jpg",
+      "width": 480,
+      "height": 823,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Wipeoutpure.jpg"
+    },
+    "checkedAt": "2026-12-21T14:01:08.318Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "SCE Studio Liverpool"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "xenoblade-chronicles-definitive-edition": {
+    "key": "Xenoblade Chronicles: Definitive Edition",
+    "wikipedia": {
+      "title": "Xenoblade Chronicles (video game)",
+      "url": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)"
+    },
+    "qid": "Q1287714",
+    "summary": "Xenoblade Chronicles is an action role-playing game developed by Monolith Soft and published by Nintendo for the Wii. Initially released in Japan in 2010, it was later released in the PAL regions in 2011 and in North America in 2012. A port for the New Nintendo 3DS was released in 2015.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d9/Xenoblade_box_artwork.png",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Xenoblade_box_artwork.png"
+    },
+    "checkedAt": "2026-12-21T14:01:08.568Z",
+    "facts": {
+      "year": 2010,
+      "developers": [
+        "Monolith Soft Inc."
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action role-playing game",
+        "science fiction"
+      ]
+    }
+  },
+  "yakuza-kenzan": {
+    "key": "Yakuza Kenzan",
+    "wikipedia": {
+      "title": "Ryū ga Gotoku Kenzan!",
+      "url": "https://en.wikipedia.org/wiki/Ry%C5%AB_ga_Gotoku_Kenzan!"
+    },
+    "qid": "Q2093486",
+    "summary": "Ryū ga Gotoku Kenzan! is a 2008 action-adventure video game developed and published by Sega for the PlayStation 3. It is a jidaigeki-themed spin-off game in the Like a Dragon series.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/12/Ryu_ga_Gotoku_Kenzan%21_cover.png",
+      "width": 480,
+      "height": 555,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ryu_ga_Gotoku_Kenzan!_cover.png"
+    },
+    "checkedAt": "2026-12-21T14:01:08.829Z",
+    "facts": {
+      "year": 2008,
+      "developers": [],
+      "publishers": [],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "yoshi-and-the-mysterious-book": {
+    "key": "Yoshi and the Mysterious Book",
+    "wikipedia": {
+      "title": "Yoshi and the Mysterious Book",
+      "url": "https://en.wikipedia.org/wiki/Yoshi_and_the_Mysterious_Book"
+    },
+    "qid": "Q136231548",
+    "summary": "Yoshi and the Mysterious Book is a 2026 platform game developed by Good-Feel and published by Nintendo for the Nintendo Switch 2. The game follows Yoshi as he enters a living encyclopedia, where he seeks and interacts with peculiar creatures in the book's pages in order to solve puzzles, complete objectives, and traverse through levels. Released on May 21, 2026, the game succeeded Yoshi's Crafted World (2019) as the ninth main installment in the Yoshi series and the fifth released for a home console.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Yoshi_Book.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Yoshi_Book.png"
+    },
+    "checkedAt": "2026-12-21T14:01:09.095Z",
+    "facts": {
+      "year": 2026,
+      "developers": [
+        "Good-Feel"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "platform game"
+      ]
+    }
   }
 }
