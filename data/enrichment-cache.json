@@ -4555,27 +4555,9 @@
     }
   },
   "nhl-legacy-edition": {
-    "key": "NHL: Legacy Edition",
-    "wikipedia": {
-      "title": "NHL 16",
-      "url": "https://en.wikipedia.org/wiki/NHL_16"
-    },
-    "qid": "Q20379871",
-    "summary": "NHL 16 is an ice hockey simulation video game developed by EA Canada and published by EA Sports. It is the 25th installment of the NHL series and was released on September 15, 2015, in North America and September 17 and 18 in Europe, Australia and New Zealand. The game was released on PlayStation 4 and Xbox One, with a separate release for PlayStation 3 and Xbox 360 titled NHL: Legacy Edition.",
-    "cover": null,
-    "checkedAt": "2026-10-15T15:45:42.631Z",
-    "facts": {
-      "year": 2015,
-      "developers": [
-        "EA Vancouver"
-      ],
-      "publishers": [
-        "EA Sports"
-      ],
-      "genres": [
-        "ice hockey"
-      ]
-    }
+    "key": "NHL Legacy Edition",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:16.957Z"
   },
   "oddworld-abes-oddysee": {
     "key": "Oddworld: Abe's Oddysee",
@@ -8964,7 +8946,7 @@
     }
   },
   "crash-team-racing-nitro-fueled": {
-    "key": "Crash Team Racing Nitro-Fueled",
+    "key": "Crash Team Racing: Nitro-Fueled",
     "wikipedia": {
       "title": "Crash Team Racing Nitro-Fueled",
       "url": "https://en.wikipedia.org/wiki/Crash_Team_Racing_Nitro-Fueled"
@@ -8978,7 +8960,7 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:Crash_Team_Racing_Nitro-Fueled_cover_art.jpg"
     },
-    "checkedAt": "2026-10-19T06:26:28.586Z",
+    "checkedAt": "2026-12-28T15:23:10.895Z",
     "facts": {
       "year": 2019,
       "developers": [
@@ -17378,7 +17360,7 @@
     "checkedAt": "2026-11-23T17:07:33.378Z"
   },
   "007-quantum-of-solace": {
-    "key": "007: Quantum of Solace",
+    "key": "007 Quantum of Solace",
     "wikipedia": {
       "title": "007: Quantum of Solace",
       "url": "https://en.wikipedia.org/wiki/007:_Quantum_of_Solace"
@@ -17392,7 +17374,7 @@
       "source": "Wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/File:Quantum_of_Solace_Cover_Art.PNG"
     },
-    "checkedAt": "2026-12-21T13:59:59.816Z",
+    "checkedAt": "2026-12-28T15:23:07.735Z",
     "facts": {
       "year": 2008,
       "developers": [
@@ -24087,6 +24069,930 @@
       ],
       "genres": [
         "platform game"
+      ]
+    }
+  },
+  "armsx3": {
+    "key": "ARMSX3",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:08.206Z"
+  },
+  "ballance": {
+    "key": "Ballance",
+    "wikipedia": {
+      "title": "Ballance (video game)",
+      "url": "https://en.wikipedia.org/wiki/Ballance_(video_game)"
+    },
+    "qid": "Q805148",
+    "summary": "Ballance is a 3D puzzle video game for Microsoft Windows. It was developed by German studio Cyparade, published by Atari Europe, and first released in Europe on 2 April 2004. The gameplay is similar to Marble Madness, in that the player controls a ball via keyboard, moving it along a course while trying not to fall off the screen.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Ballance_Coverart.png",
+      "width": 480,
+      "height": 681,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ballance_Coverart.png"
+    },
+    "checkedAt": "2026-12-28T15:23:08.457Z",
+    "facts": {
+      "year": 2004,
+      "developers": [],
+      "publishers": [
+        "Atari"
+      ],
+      "genres": [
+        "puzzle"
+      ]
+    }
+  },
+  "batman-arkham-origins": {
+    "key": "Batman: Arkham Origins",
+    "wikipedia": {
+      "title": "Batman: Arkham Origins",
+      "url": "https://en.wikipedia.org/wiki/Batman:_Arkham_Origins"
+    },
+    "qid": "Q10826261",
+    "summary": "Batman: Arkham Origins is a 2013 action-adventure game developed by WB Games Montréal and published by Warner Bros. Interactive Entertainment. Based on the DC Comics superhero Batman, it is the follow-up to the 2011 video game Batman: Arkham City and is the third main installment in the Batman: Arkham series.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Batman-Arkham-Origins-Box-Art.jpg",
+      "width": 480,
+      "height": 606,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Batman-Arkham-Origins-Box-Art.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:08.696Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "Warner Bros. Games"
+      ],
+      "publishers": [
+        "Warner Bros. Games"
+      ],
+      "genres": [
+        "action-adventure game",
+        "beat 'em up",
+        "stealth game",
+        "Christmas"
+      ]
+    }
+  },
+  "bayonetta": {
+    "key": "Bayonetta",
+    "wikipedia": {
+      "title": "Bayonetta (video game)",
+      "url": "https://en.wikipedia.org/wiki/Bayonetta_(video_game)"
+    },
+    "qid": "Q791569",
+    "summary": "Bayonetta is a 2009 action-adventure game developed by PlatinumGames and published by Sega. It was released for PlayStation 3 and Xbox 360 in Japan in October 2009, and in North America and Europe in January 2010. It was released on Wii U in September 2014, Windows in April 2017, Nintendo Switch in February 2018, and PlayStation 4 and Xbox One in February 2020.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Bayonetta_box_artwork.png",
+      "width": 480,
+      "height": 543,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Bayonetta_box_artwork.png"
+    },
+    "checkedAt": "2026-12-28T15:23:08.953Z",
+    "facts": {
+      "year": 2009,
+      "developers": [],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "action-adventure game",
+        "third-person shooter",
+        "action game",
+        "character-action"
+      ]
+    }
+  },
+  "breakdown": {
+    "key": "Breakdown",
+    "wikipedia": {
+      "title": "Breakdown (video game)",
+      "url": "https://en.wikipedia.org/wiki/Breakdown_(video_game)"
+    },
+    "qid": "Q903728",
+    "summary": "Breakdown (ブレイクダウン, Bureikudaun) is a 2004 action-adventure game developed and published by Namco for the Xbox. In 2018, Microsoft announced it would be available via backwards compatibility on the Xbox One. The game received mixed reviews from critics.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/35/Breakdowncover.jpg",
+      "width": 480,
+      "height": 684,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Breakdowncover.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:09.253Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "Namco"
+      ],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "genres": [
+        "action-adventure game",
+        "first-person shooter",
+        "science fiction"
+      ]
+    }
+  },
+  "breakers-revenge": {
+    "key": "Breakers Revenge",
+    "wikipedia": {
+      "title": "Breakers (1996 video game)",
+      "url": "https://en.wikipedia.org/wiki/Breakers_(1996_video_game)"
+    },
+    "qid": "Q2924231",
+    "summary": "Breakers (ブレイカーズ, Bureikāzu) is a 1996 fighting game developed by Visco Corporation, which was released for the Neo Geo. It was followed up by Breakers Revenge (ブレイカーズリベンジ, Bureikāzu Ribenji) in 1998 and Breakers Revenge Chicago (Japanese: ブレイカーズリベンジ死嘩護), developed by exA-Arcadia and released in July 2024.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Breakers_arcade_flyer.jpg",
+      "width": 480,
+      "height": 610,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Breakers_arcade_flyer.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:09.506Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "Visco Corporation"
+      ],
+      "publishers": [
+        "SNK"
+      ],
+      "genres": [
+        "fighting game"
+      ]
+    }
+  },
+  "call-of-duty-ghosts": {
+    "key": "Call of Duty: Ghosts",
+    "wikipedia": {
+      "title": "Call of Duty: Ghosts",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Duty:_Ghosts"
+    },
+    "qid": "Q12147068",
+    "summary": "Call of Duty: Ghosts is a 2013 first-person shooter game developed by Infinity Ward and published by Activision. It is the tenth major installment in the Call of Duty series and the sixth developed by Infinity Ward. It was released for PlayStation 3, Wii U, Windows, Xbox 360, PlayStation 4, and Xbox One in November 2013.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/Call_of_duty_ghosts_box_art.jpg",
+      "width": 480,
+      "height": 699,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Call_of_duty_ghosts_box_art.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:09.752Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "Infinity Ward"
+      ],
+      "publishers": [],
+      "genres": [
+        "first-person shooter",
+        "science fiction",
+        "post-apocalyptic"
+      ]
+    }
+  },
+  "cemu-android-port": {
+    "key": "Cemu - Android Port",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:10.116Z"
+  },
+  "colin-mcrae-rally-20": {
+    "key": "Colin McRae Rally 2.0",
+    "wikipedia": {
+      "title": "Colin McRae Rally 2.0",
+      "url": "https://en.wikipedia.org/wiki/Colin_McRae_Rally_2.0"
+    },
+    "qid": "Q2630066",
+    "summary": "Colin McRae Rally 2.0 is a racing video game developed and published by Codemasters for PlayStation, Microsoft Windows and Game Boy Advance.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Colin_McRae_Rally_2_cover.jpg",
+      "width": 480,
+      "height": 465,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Colin_McRae_Rally_2_cover.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:10.384Z",
+    "facts": {
+      "year": 2000,
+      "developers": [
+        "Codemasters"
+      ],
+      "publishers": [
+        "Codemasters"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "colin-mcrae-dirt-2": {
+    "key": "Colin McRae: DiRT 2",
+    "wikipedia": {
+      "title": "Colin McRae: Dirt 2",
+      "url": "https://en.wikipedia.org/wiki/Colin_McRae:_Dirt_2"
+    },
+    "qid": "Q2269831",
+    "summary": "Colin McRae: Dirt 2 (stylised as Colin McRae: DiRT 2) known outside Europe as Dirt 2 is a racing video game developed and published by Codemasters in 2009, first for the Nintendo DS, PlayStation 3, PlayStation Portable, Wii and Xbox 360, and then later for PC platforms (Windows, Mac OS X). It is the sequel to Colin McRae: Dirt. Dirt 2 is the first game in the series since McRae's death in 2007 and the last to feature his name in the title.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/7a/Dirt_2_box_art.jpg",
+      "width": 480,
+      "height": 599,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Dirt_2_box_art.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:10.641Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Codemasters"
+      ],
+      "publishers": [
+        "Codemasters"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "diddy-kong-racing": {
+    "key": "Diddy Kong Racing",
+    "wikipedia": {
+      "title": "Diddy Kong Racing",
+      "url": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing"
+    },
+    "qid": "Q545072",
+    "summary": "Diddy Kong Racing is a 1997 kart racing game developed and published by Rare for the Nintendo 64. The game revolves around Diddy Kong and his friends' attempt to defeat the intergalactic antagonist, a wizard pig named Wizpig, through winning a series of races. The player takes control of any of the featured characters throughout the game.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/72/Diddy_Kong_Racing_Cover_Art.png",
+      "width": 480,
+      "height": 339,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Diddy_Kong_Racing_Cover_Art.png"
+    },
+    "checkedAt": "2026-12-28T15:23:11.140Z",
+    "facts": {
+      "year": 1997,
+      "developers": [
+        "Rare Ltd."
+      ],
+      "publishers": [
+        "Rare Ltd."
+      ],
+      "genres": [
+        "racing",
+        "vehicular combat game",
+        "Christmas",
+        "mascot racer"
+      ]
+    }
+  },
+  "die-hard-trilogy": {
+    "key": "Die Hard Trilogy",
+    "wikipedia": {
+      "title": "Die Hard Trilogy",
+      "url": "https://en.wikipedia.org/wiki/Die_Hard_Trilogy"
+    },
+    "qid": "Q761941",
+    "summary": "Die Hard Trilogy is an action video game developed by Probe Entertainment, published by Fox Interactive and distributed by 20th Century Fox Home Entertainment in North America and Electronic Arts in Europe for the PlayStation, Sega Saturn and Microsoft Windows. The game is based on the first three installments of the Die Hard series of action movies, with each film entry being represented through a different gameplay genre.\nThe game was well received and would eventually become a PlayStation Greatest Hits and PlayStation Platinum game.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b8/Die_Hard_Trilogy_Coverart.png",
+      "width": 480,
+      "height": 719,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Die_Hard_Trilogy_Coverart.png"
+    },
+    "checkedAt": "2026-12-28T15:23:11.393Z",
+    "facts": {
+      "year": 1996,
+      "developers": [
+        "Acclaim Studios London"
+      ],
+      "publishers": [],
+      "genres": [
+        "shoot 'em up",
+        "third-person shooter",
+        "Christmas"
+      ]
+    }
+  },
+  "dirplayer": {
+    "key": "DirPlayer",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:11.752Z"
+  },
+  "eka2l1": {
+    "key": "EKA2l1",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:12.056Z"
+  },
+  "f-15-ii-enhanced": {
+    "key": "F-15 II Enhanced",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:12.495Z"
+  },
+  "finalburn-neo": {
+    "key": "FinalBurn Neo",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:12.881Z"
+  },
+  "fivepocket": {
+    "key": "FivePocket",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:13.254Z"
+  },
+  "halo-2": {
+    "key": "Halo 2",
+    "wikipedia": {
+      "title": "Halo 2",
+      "url": "https://en.wikipedia.org/wiki/Halo_2"
+    },
+    "qid": "Q252804",
+    "summary": "Halo 2 is a 2004 first-person shooter game developed by Bungie and published by Microsoft Game Studios for the Xbox. The second installment in the Halo franchise, the campaign follows the supersoldier Master Chief and the disgraced alien commander Arbiter in a 26th-century conflict between the United Nations Space Command, the genocidal Covenant, and the parasitic Flood.\nAfter the success of Halo: Combat Evolved (2001), a sequel was expected and highly anticipated.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Halo2-cover.png",
+      "width": 480,
+      "height": 598,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Halo2-cover.png"
+    },
+    "checkedAt": "2026-12-28T15:23:13.499Z",
+    "facts": {
+      "year": 2004,
+      "developers": [
+        "Bungie"
+      ],
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "genres": [
+        "first-person shooter",
+        "science fiction"
+      ]
+    }
+  },
+  "j2me-loader": {
+    "key": "J2ME Loader",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:13.916Z"
+  },
+  "mafia-ii": {
+    "key": "Mafia II",
+    "wikipedia": {
+      "title": "Mafia II",
+      "url": "https://en.wikipedia.org/wiki/Mafia_II"
+    },
+    "qid": "Q59154",
+    "summary": "Mafia II is a 2010 action-adventure game developed by 2K Czech and published by 2K. It was released on 24 August 2010 for PlayStation 3, Windows, and Xbox 360. The game is a standalone sequel to 2002's Mafia, and the second installment in the Mafia series. Set within the fictional city of Empire Bay from 1945 to 1951, the story follows Vito Scaletta, a young Sicilian-American mobster and war veteran, who becomes caught in a power struggle among the city's Mafia crime families while attempting to pay back his father's debts and secure a better lifestyle.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Mafia_II_Boxart.jpg",
+      "width": 480,
+      "height": 720,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Mafia_II_Boxart.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:14.199Z",
+    "facts": {
+      "year": 2010,
+      "developers": [],
+      "publishers": [
+        "2K"
+      ],
+      "genres": [
+        "third-person shooter",
+        "action-adventure game"
+      ]
+    }
+  },
+  "mario-kart-arcade-gp": {
+    "key": "Mario Kart Arcade GP",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:14.711Z"
+  },
+  "mario-party-superstars": {
+    "key": "Mario Party Superstars",
+    "wikipedia": {
+      "title": "Mario Party Superstars",
+      "url": "https://en.wikipedia.org/wiki/Mario_Party_Superstars"
+    },
+    "qid": "Q107250201",
+    "summary": "Mario Party Superstars is a 2021 party video game developed by NDcube and published by Nintendo for the Nintendo Switch. It is the 12th home console installment in the Mario Party series, and the second for the Nintendo Switch following Super Mario Party (2018). It was released on October 29, 2021.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Mario_Party_Superstars_cover_art.jpg",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Mario_Party_Superstars_cover_art.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:14.967Z",
+    "facts": {
+      "year": 2021,
+      "developers": [
+        "Nintendo Cube"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "party"
+      ]
+    }
+  },
+  "nba-jam-on-fire-edition": {
+    "key": "NBA JAM: On Fire Edition",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:15.391Z"
+  },
+  "new-super-mario-bros-u": {
+    "key": "New Super Mario Bros. U",
+    "wikipedia": {
+      "title": "New Super Mario Bros. U",
+      "url": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros._U"
+    },
+    "qid": "Q1506526",
+    "summary": "New Super Mario Bros. U is a 2012 platform game developed and published by Nintendo as a launch title for the Wii U. A sequel to New Super Mario Bros. Wii and the fourth and final entry in the New Super Mario Bros.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/03/New_Super_Mario_Bros._U_box_art.png",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:New_Super_Mario_Bros._U_box_art.png"
+    },
+    "checkedAt": "2026-12-28T15:23:15.652Z",
+    "facts": {
+      "year": 2012,
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "platform game"
+      ]
+    }
+  },
+  "new-super-mario-bros-wii": {
+    "key": "New Super Mario Bros. Wii",
+    "wikipedia": {
+      "title": "New Super Mario Bros. Wii",
+      "url": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros._Wii"
+    },
+    "qid": "Q170410",
+    "summary": "New Super Mario Bros. Wii is a 2009 platform game developed and published by Nintendo for the Wii. A follow-up to New Super Mario Bros., it was first released in Australia, North America, and Europe in November 2009, followed by Japan a month later.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/NewSuperMarioBrosWiiBoxart.png",
+      "width": 480,
+      "height": 652,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:NewSuperMarioBrosWiiBoxart.png"
+    },
+    "checkedAt": "2026-12-28T15:23:16.160Z",
+    "facts": {
+      "year": 2009,
+      "developers": [
+        "Nintendo Entertainment Analysis & Development"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "platform game",
+        "side-scrolling"
+      ]
+    }
+  },
+  "nhl-24-pc": {
+    "key": "NHL 24 PC",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:16.508Z"
+  },
+  "noita": {
+    "key": "Noita",
+    "wikipedia": {
+      "title": "Noita (video game)",
+      "url": "https://en.wikipedia.org/wiki/Noita_(video_game)"
+    },
+    "qid": "Q68680176",
+    "summary": "Noita is a 2020 platformer and roguelike game developed by Nolla Games. Players control a witch, called minä (lit. 'I') in the in game bestiary, that can collect and cast spells with wands in order to defeat enemies named after Finnish mythological creatures. The main game leads the player down a series of pseudorandomly generated areas ending in a boss fight, although the game contains much more secret and supplementary content.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Noita_game_logo.jpg",
+      "width": 480,
+      "height": 224,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Noita_game_logo.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:17.212Z",
+    "facts": {
+      "year": 2019,
+      "developers": [
+        "Nolla Games"
+      ],
+      "publishers": [
+        "Nolla Games"
+      ],
+      "genres": [
+        "roguelike",
+        "action game",
+        "falling-sand game",
+        "action-adventure game"
+      ]
+    }
+  },
+  "ogre-battle-64-person-of-lordly-caliber": {
+    "key": "Ogre Battle 64: Person of Lordly Caliber",
+    "wikipedia": {
+      "title": "Ogre Battle 64",
+      "url": "https://en.wikipedia.org/wiki/Ogre_Battle_64"
+    },
+    "qid": "Q2295559",
+    "summary": "Ogre Battle 64: Person of Lordly Caliber is a real-time tactical role-playing game developed by Quest Corporation. The game was published for the Nintendo 64 by Nintendo in Japan and by Atlus USA in North America. Though conceptually similar to Ogre Battle: The March of the Black Queen, significant gameplay tweaks were implemented to change the game's overall flow.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/OgreBattle64.jpg",
+      "width": 480,
+      "height": 330,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:OgreBattle64.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:17.442Z",
+    "facts": {
+      "year": 1999,
+      "developers": [
+        "Quest"
+      ],
+      "publishers": [
+        "Nintendo",
+        "Square Enix"
+      ],
+      "genres": [
+        "tactical role-playing game",
+        "real-time strategy"
+      ]
+    }
+  },
+  "pokemon-black-pokemon-white": {
+    "key": "Pokemon Black / Pokemon White",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:17.887Z"
+  },
+  "ratchet-and-clank-into-the-nexus": {
+    "key": "Ratchet & Clank: Into the Nexus",
+    "wikipedia": {
+      "title": "Ratchet & Clank: Into the Nexus",
+      "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Into_the_Nexus"
+    },
+    "qid": "Q13759410",
+    "summary": "Ratchet & Clank: Into the Nexus (known as Ratchet & Clank: Nexus in PAL regions) is a 2013 third-person shooter platform video game developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation 3. It is the eighth main installment in the Ratchet & Clank series and the fourth and final installment of its Future saga. The series is noted for the inclusion of exotic and unique locations and over-the-top gadgets, elements of the traditional Ratchet & Clank experience that return in this game.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Ratchet_%26_Clank_Into_the_Nexus_Cover.jpg",
+      "width": 480,
+      "height": 504,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ratchet_%26_Clank_Into_the_Nexus_Cover.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:18.135Z",
+    "facts": {
+      "year": 2013,
+      "developers": [
+        "Insomniac Games"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "platform game",
+        "third-person shooter"
+      ]
+    }
+  },
+  "re-stunts": {
+    "key": "re-stunts",
+    "wikipedia": null,
+    "checkedAt": "2026-12-28T15:23:18.503Z"
+  },
+  "ridge-racer-7": {
+    "key": "Ridge Racer 7",
+    "wikipedia": {
+      "title": "Ridge Racer 7",
+      "url": "https://en.wikipedia.org/wiki/Ridge_Racer_7"
+    },
+    "qid": "Q2708202",
+    "summary": "Ridge Racer 7 is a 2006 racing video game developed and published by Namco Bandai Games for the PlayStation 3. An installment in the Ridge Racer series, it is an enhanced version of Xbox 360 exclusive Ridge Racer 6 with more content, releasing as a launch title for the console.\nThe game has around 40 cars, many of which are from Ridge Racer 6 and Ridge Racer (PSP).",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/97/Ridge_Racer_7_Coverart.png",
+      "width": 480,
+      "height": 562,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Ridge_Racer_7_Coverart.png"
+    },
+    "checkedAt": "2026-12-28T15:23:18.723Z",
+    "facts": {
+      "year": 2006,
+      "developers": [
+        "Bandai Namco Entertainment"
+      ],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "genres": [
+        "racing"
+      ]
+    }
+  },
+  "rock-band": {
+    "key": "Rock Band",
+    "wikipedia": {
+      "title": "Rock Band (video game)",
+      "url": "https://en.wikipedia.org/wiki/Rock_Band_(video_game)"
+    },
+    "qid": "Q1195153",
+    "summary": "Rock Band is a 2007 rhythm game developed by Harmonix, published by MTV Games, and distributed by Electronic Arts. It is the first installment in the Rock Band series. The Xbox 360 and PlayStation 3 versions were released in North America on November 20, 2007, while the PlayStation 2 version was released on December 18, 2007 and the Wii version on June 22, 2008.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Rock_band_cover.jpg",
+      "width": 480,
+      "height": 600,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Rock_band_cover.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:19.013Z",
+    "facts": {
+      "year": 2007,
+      "developers": [
+        "Harmonix Music Systems",
+        "Pi Studios"
+      ],
+      "publishers": [
+        "MTV Games"
+      ],
+      "genres": [
+        "rhythm game"
+      ]
+    }
+  },
+  "spyro-the-dragon": {
+    "key": "Spyro the Dragon",
+    "wikipedia": {
+      "title": "Spyro the Dragon",
+      "url": "https://en.wikipedia.org/wiki/Spyro_the_Dragon"
+    },
+    "qid": "Q858391",
+    "summary": "Spyro the Dragon is a 1998 platform game originally developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation. The first game in the Spyro series, it stars the title character, a young purple dragon named Spyro, and his dragonfly companion, Sparx, who must journey across the Dragon Kingdom to defeat Gnasty Gnorc, who has overtaken the five dragon Homeworlds by trapping the other dragons in crystal and turning their hoard of gems into an army of minions. Spyro the Dragon is an open-ended 3D platformer, featuring large, sprawling levels in which the player must locate collectable items, among which are gemstones, crystallized dragons, and stolen dragon eggs.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Spyro_the_Dragon.jpg",
+      "width": 480,
+      "height": 471,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Spyro_the_Dragon.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:19.275Z",
+    "facts": {
+      "year": 1998,
+      "developers": [
+        "Insomniac Games"
+      ],
+      "publishers": [
+        "Sony Interactive Entertainment"
+      ],
+      "genres": [
+        "platform game"
+      ]
+    }
+  },
+  "star-fox-assault": {
+    "key": "Star Fox: Assault",
+    "wikipedia": {
+      "title": "Star Fox: Assault",
+      "url": "https://en.wikipedia.org/wiki/Star_Fox:_Assault"
+    },
+    "qid": "Q2666042",
+    "summary": "Star Fox: Assault is a 2005 third-person shooter game developed by Namco and published by Nintendo for the GameCube. It is the fourth released title in the Star Fox series. The game was released on 15 February 2005 in North America, on 24 February 2005 in Japan, on 29 April 2005 in Europe, and on 16 June 2005 in Australia.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Assaultbox.jpg",
+      "width": 480,
+      "height": 666,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Assaultbox.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:19.524Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Bandai Namco Entertainment"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "shoot 'em up"
+      ]
+    }
+  },
+  "stronghold": {
+    "key": "Stronghold",
+    "wikipedia": {
+      "title": "Stronghold (2001 video game)",
+      "url": "https://en.wikipedia.org/wiki/Stronghold_(2001_video_game)"
+    },
+    "qid": "Q846549",
+    "summary": "Stronghold is a 2001 real-time strategy video game developed by Firefly Studios and originally published by Gathering of Developers for Microsoft Windows and Mac OS X. It is the first instalment of the Stronghold series. The game focuses primarily on conquest and expansion through military pursuits but also has prominent economic and infrastructure development elements. There is both an economic and a military campaign to be played and both are discussed in the game manual.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Stronghold_%282001%29_Coverart.png",
+      "width": 480,
+      "height": 672,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Stronghold_(2001)_Coverart.png"
+    },
+    "checkedAt": "2026-12-28T15:23:20.105Z",
+    "facts": {
+      "year": 2001,
+      "developers": [
+        "Firefly Studios"
+      ],
+      "publishers": [
+        "Take-Two Interactive",
+        "Gathering of Developers"
+      ],
+      "genres": [
+        "real-time strategy"
+      ]
+    }
+  },
+  "super-paper-mario": {
+    "key": "Super Paper Mario",
+    "wikipedia": {
+      "title": "Super Paper Mario",
+      "url": "https://en.wikipedia.org/wiki/Super_Paper_Mario"
+    },
+    "qid": "Q522508",
+    "summary": "Super Paper Mario is a 2007 action role-playing game developed by Intelligent Systems and published by Nintendo for the Wii. It is the third installment in the Paper Mario series following Paper Mario: The Thousand-Year Door (2004), and the first Mario game on the Wii. The game follows Mario, Peach, Bowser, and Luigi as they attempt to collect Pure Hearts and stop Count Bleck and his minions from destroying the universe.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Super_Paper_Mario_cover.jpg",
+      "width": 480,
+      "height": 674,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Super_Paper_Mario_cover.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:20.338Z",
+    "facts": {
+      "year": 2007,
+      "developers": [
+        "Intelligent Systems"
+      ],
+      "publishers": [
+        "Nintendo"
+      ],
+      "genres": [
+        "platform game",
+        "role-playing"
+      ]
+    }
+  },
+  "tales-of-the-abyss": {
+    "key": "Tales of the Abyss",
+    "wikipedia": {
+      "title": "Tales of the Abyss",
+      "url": "https://en.wikipedia.org/wiki/Tales_of_the_Abyss"
+    },
+    "qid": "Q82050",
+    "summary": "Tales of the Abyss is an action role-playing game developed by Namco Tales Studio. It is the eighth main title in their Tales series and was released in celebration of the series' 10th anniversary. Originally released for the PlayStation 2, the game was published by Namco in Japan in December 2005, and Bandai Namco Games in North America in October 2006.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/76/Talesoftheabyss_us.jpg",
+      "width": 480,
+      "height": 679,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Talesoftheabyss_us.jpg"
+    },
+    "checkedAt": "2026-12-28T15:23:20.572Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Namco Tales Studio"
+      ],
+      "publishers": [
+        "Namco"
+      ],
+      "genres": [
+        "role-playing",
+        "action role-playing game"
+      ]
+    }
+  },
+  "time-crisis-ii": {
+    "key": "Time Crisis II",
+    "wikipedia": {
+      "title": "Time Crisis II",
+      "url": "https://en.wikipedia.org/wiki/Time_Crisis_II"
+    },
+    "qid": "Q3528933",
+    "summary": "Time Crisis II is a 1997 light-gun shooter video game developed and published by Namco for arcades. It is the second installment in the Time Crisis series. The game incorporates the same mechanics of its predecessor, with some minor changes, but with the addition of co-operative two-player gaming.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/87/Time_Crisis_II_Flyer.jpeg",
+      "width": 480,
+      "height": 624,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Time_Crisis_II_Flyer.jpeg"
+    },
+    "checkedAt": "2026-12-28T15:23:20.823Z",
+    "facts": {
+      "year": 2001,
+      "developers": [
+        "Namco"
+      ],
+      "publishers": [
+        "Namco"
+      ],
+      "genres": [
+        "shoot 'em up"
+      ]
+    }
+  },
+  "urban-chaos": {
+    "key": "Urban Chaos",
+    "wikipedia": {
+      "title": "Urban Chaos",
+      "url": "https://en.wikipedia.org/wiki/Urban_Chaos"
+    },
+    "qid": "Q1440402",
+    "summary": "Urban Chaos is the debut video game of English developer Mucky Foot Productions with its initial release in 1999 on Microsoft Windows. It was subsequently released on the PlayStation and Dreamcast. The game was published by Eidos Interactive.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Urban_Chaos_Coverart.png",
+      "width": 480,
+      "height": 480,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Urban_Chaos_Coverart.png"
+    },
+    "checkedAt": "2026-12-28T15:23:21.079Z",
+    "facts": {
+      "year": 1999,
+      "developers": [
+        "Mucky Foot Productions"
+      ],
+      "publishers": [
+        "Eidos Interactive"
+      ],
+      "genres": [
+        "action-adventure game"
+      ]
+    }
+  },
+  "vampire-night": {
+    "key": "Vampire Night",
+    "wikipedia": {
+      "title": "Vampire Night",
+      "url": "https://en.wikipedia.org/wiki/Vampire_Night"
+    },
+    "qid": "Q850587",
+    "summary": "Vampire Night (ヴァンパイアナイト, Vanpaia Naito) is a 2000 light-gun shooter video game developed by Wow Entertainment and published by Namco for arcades. It is a collaboration between Sega and Namco. It was later released for PlayStation 2 in November 2001.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/45/Vampire_Night_Flyer.jpeg",
+      "width": 480,
+      "height": 628,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Vampire_Night_Flyer.jpeg"
+    },
+    "checkedAt": "2026-12-28T15:23:21.349Z",
+    "facts": {
+      "year": 2000,
+      "developers": [
+        "Sega Wow"
+      ],
+      "publishers": [
+        "Namco"
+      ],
+      "genres": [
+        "light-gun shooter",
+        "vampire"
+      ]
+    }
+  },
+  "x-men-legends-ii-rise-of-apocalypse": {
+    "key": "X-Men Legends II: Rise of Apocalypse",
+    "wikipedia": {
+      "title": "X-Men Legends II: Rise of Apocalypse",
+      "url": "https://en.wikipedia.org/wiki/X-Men_Legends_II:_Rise_of_Apocalypse"
+    },
+    "qid": "Q134208",
+    "summary": "X-Men Legends II: Rise of Apocalypse is an action role-playing game developed by Raven Software and published by Activision. It is the follow-up to 2004's X-Men Legends. It was released in September 2005 for the GameCube, Windows, PlayStation 2, and Xbox.",
+    "cover": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/30/X-Men_Legends_II_-_Rise_of_Apocalypse_Coverart.png",
+      "width": 480,
+      "height": 664,
+      "source": "Wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:X-Men_Legends_II_-_Rise_of_Apocalypse_Coverart.png"
+    },
+    "checkedAt": "2026-12-28T15:23:21.586Z",
+    "facts": {
+      "year": 2005,
+      "developers": [
+        "Raven Software"
+      ],
+      "publishers": [],
+      "genres": [
+        "action role-playing game",
+        "role-playing"
       ]
     }
   }
